@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مراجعات الفاينل</title>
+<meta name="description" content="مراجعات وأسئلة تدريبية وملفات مذاكرة لمواد الجامعة.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1c2230;--mut:#5d6678;--line:#dde1ea;--ac:#0e7c86;--ac2:#e5484d;--ok:#147a43;--okb:#e2f5ea;--no:#b3261e;--nob:#fce8e6;--grad:linear-gradient(135deg,#0e7c86,#1450b4)}
+@media (prefers-color-scheme:dark){:root{--bg:#10131a;--card:#1a1f2a;--tx:#e8ebf2;--mut:#a3abbd;--line:#2c3446;--ac:#2dd4bf;--ok:#6fd39a;--okb:#143524;--no:#ff9c94;--nob:#43201e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.8 "Cairo",system-ui,"Segoe UI",Tahoma,sans-serif}
+header{background:var(--grad);color:#fff;padding:34px 16px 26px;text-align:center}
+header h1{margin:0;font-size:1.9rem;font-weight:800}
+header p{margin:6px 0 0;opacity:.92}
+header .logo{background:#fff;border-radius:16px;padding:10px 18px;display:inline-block;margin-bottom:14px}
+header .logo img{height:64px;display:block}
+.disclaimer{font-size:.9rem;opacity:.95;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:3px 16px;display:inline-block;margin-top:12px}
+main{max-width:780px;margin:auto;padding:18px 14px 40px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:7px 16px;cursor:pointer;transition:.15s}
+button:hover{border-color:var(--ac)}
+button:disabled{cursor:default}
+nav button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:700}
+#bar-wrap{position:sticky;top:0;background:var(--bg);padding:10px 0 8px;z-index:2;border-bottom:1px solid var(--line)}
+#score{font-weight:800}
+#progress{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:6px}
+#progress>div{height:100%;width:0;background:var(--grad);border-radius:99px;transition:width .3s}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.actions .primary{background:var(--ac2);border-color:var(--ac2);color:#fff;font-weight:700}
+.actions .warn{background:#f59e0b;border-color:#f59e0b;color:#fff;font-weight:700}
+.actions a.dl{display:inline-block;background:var(--ac);color:#fff;font-weight:700;text-decoration:none;border-radius:12px;padding:7px 16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.q h2{font-size:1.05rem;margin:0 0 10px}
+.q .ch{font-size:.8rem;color:var(--mut);font-weight:700}
+.q button{display:block;width:100%;text-align:right;margin-top:8px;background:transparent;border-radius:10px;padding:9px 14px}
+.q button.ok{background:var(--okb);border-color:var(--ok);color:var(--ok);font-weight:700}
+.q button.no{background:var(--nob);border-color:var(--no);color:var(--no)}
+.why{margin-top:10px;font-size:.95rem;color:var(--mut);background:var(--bg);border-radius:10px;padding:8px 12px}
+.subject{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:14px;text-decoration:none;color:var(--tx);box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.subject h2{margin:0 0 4px;font-size:1.25rem}
+.subject p{margin:0;color:var(--mut)}
+.subject.soon{opacity:.55}
+footer{text-align:center;padding:26px 16px 36px;color:var(--mut);border-top:1px solid var(--line);margin-top:30px}
+footer .social{display:flex;justify-content:center;gap:14px;margin-bottom:10px}
+footer .social a{display:inline-flex;align-items:center;gap:7px;color:var(--tx);text-decoration:none;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:7px 16px}
+footer svg{width:20px;height:20px;fill:currentColor}
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><img src="aou-logo.jpg" alt="شعار الجامعة العربية المفتوحة - مصر"></div>
+<h1>🎓 مراجعات الفاينل</h1>
+<p>أسئلة تدريبية وملفات مذاكرة — اختر المادة وابدأ</p>
+<div class="disclaimer">موقع شخصي من الطالب عمرو — ليس رسميًا من الجامعة</div>
+</header>
+<main>
+<a class="subject" href="gb102.html">
+<h2>📚 GB102 — مبادئ ريادة الأعمال</h2>
+<p>100 سؤال مراجعة على فصول 7 و8 و9 و11 + ملف مذاكرة PDF للتحميل</p>
+</a>
+<div class="subject soon">
+<h2>📖 مواد تانية</h2>
+<p>قريبًا إن شاء الله…</p>
+</div>
+</main>
+
+<footer>
+<div class="social">
+<a href="https://github.com/amr5haled" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg> GitHub</a>
+<a href="https://wa.me/amr_el7ag" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87Zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg> @Amr_el7ag</a>
+</div>
+<div>مراجعات الفاينل — بالتوفيق يا أبطال 💪</div>
+<div style="font-size:.88rem;margin-top:6px">⚠️ موقع شخصي من إعداد الطالب عمرو لمساعدة زملائه، وليس موقعًا رسميًا للجامعة العربية المفتوحة ولا يمثلها.</div>
+</footer>
+
+</body>
+</html>
