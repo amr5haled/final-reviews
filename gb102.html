@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>100 سؤال مراجعة GB102 | مراجعات الفاينل</title>
-<meta name="description" content="اختبار تدريبي من 100 سؤال على فصول 7 و8 و9 و11 من مادة GB102، مع ملف مذاكرة للتحميل.">
+<meta name="description" content="اختبار تدريبي من 100 سؤال على فصول 7 و8 و9 و11 من مادة GB102، مع وضع امتحان وملف مذاكرة للتحميل.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#eef2f8;--card:#fff;--tx:#17202e;--mut:#5d6678;--line:#dbe2ef;--ac:#0e7c86;--ac-d:#0a5c64;--red:#e5484d;--amber:#f59e0b;--ok:#147a43;--okb:#e2f5ea;--no:#b3261e;--nob:#fce8e6;--grad:linear-gradient(135deg,#0e7c86 0%,#1450b4 100%);--shadow:0 2px 10px rgba(20,50,100,.08)}
@@ -59,16 +59,45 @@ footer .social{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margi
 footer .social a{display:inline-flex;align-items:center;gap:8px;color:var(--tx);text-decoration:none;font-weight:800;background:var(--card);border:2px solid var(--line);border-radius:99px;padding:8px 20px;transition:all .15s}
 footer .social a:hover{border-color:var(--ac);transform:translateY(-1px)}
 footer svg{width:20px;height:20px;fill:currentColor}
+
+.modebar{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+.modebar button{flex:1;max-width:220px;padding:10px}
+.modebar button[aria-pressed=true]{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 3px 12px rgba(20,80,180,.35)}
+#timer{font-weight:800;text-align:center;font-size:1.15rem;margin-bottom:6px}
+#timer.low{color:var(--red)}
+.qnav{display:flex;gap:10px;margin-top:16px}
+.qnav button{flex:1;padding:12px;font-size:1.02rem}
+.qnav .next{background:var(--ac);border-color:var(--ac);color:#fff}
+.qnav button:disabled{opacity:.45}
+#counter{text-align:center;color:var(--mut);font-weight:700;margin-top:10px}
+#dots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+#dots button{width:38px;height:38px;padding:0;border-radius:12px;font-size:.85rem;background:var(--card)}
+#dots button.cur{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac)}
+#dots button.ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}
+#dots button.no{background:var(--nob);border-color:var(--no);color:var(--no)}
+#dots button.picked{background:var(--bg);border-color:var(--ac);color:var(--ac-d)}
+.q button.picked{border-color:var(--ac);background:var(--card)}
+.q button.picked .letter{background:var(--ac);border-color:var(--ac);color:#fff}
+#result{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 18px;margin-top:16px;box-shadow:var(--shadow)}
+#result .big{font-size:2.6rem;font-weight:800;line-height:1.2}
+#result .stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:14px 0}
+#result .stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 18px;font-weight:800}
+.toolbar{position:static}
 </style>
 </head>
 <body>
 <header>
 <div class="logo"><img src="aou-logo.jpg" alt="شعار الجامعة العربية المفتوحة - مصر"></div>
 <h1>📚 100 سؤال مراجعة GB102</h1>
-<p>فصول 7 و8 و9 و11 — اختر الإجابة لتظهر لك الصحيحة وشرحها</p>
+<p>فصول 7 و8 و9 و11 — سؤال بسؤال، تدريب أو امتحان</p>
 </header>
 <main>
 <div class="toolbar">
+<div class="modebar">
+<button id="mode-train" aria-pressed="true">📖 وضع التدريب</button>
+<button id="mode-exam" aria-pressed="false">⏱️ وضع الامتحان</button>
+</div>
+<div id="timer" hidden></div>
 <div id="score" aria-live="polite"></div>
 <div id="progress"><div id="progress-fill"></div></div>
 <nav id="tabs"></nav>
@@ -76,11 +105,18 @@ footer svg{width:20px;height:20px;fill:currentColor}
 <a class="dl" href="GB102.pdf" download>📥 تحميل ملف المذاكرة PDF</a>
 <button id="reset" class="primary">🔄 إعادة كل الأسئلة</button>
 <button id="redo-wrong" class="warn">🎯 إعادة اللي غلطت فيها (<span id="wrong-count">0</span>)</button>
+<button id="finish" class="primary" hidden>🏁 إنهاء الامتحان وعرض النتيجة</button>
 <button id="show-all" hidden>عرض كل الأسئلة</button>
 </div>
 </div>
-<div id="list"></div>
-<p style="color:var(--mut);margin-top:18px">الأسئلة للتدريب فقط، وليست أسئلة امتحان متوقعة.</p>
+<div id="stage"></div>
+<div class="qnav">
+<button id="prev">⬅️ السابق</button>
+<button id="next" class="next">التالي ➡️</button>
+</div>
+<div id="counter"></div>
+<div id="dots"></div>
+<p style="color:var(--mut);margin-top:18px;text-align:center">الأسئلة للتدريب فقط، وليست أسئلة امتحان متوقعة.</p>
 </main>
 
 <footer>
@@ -201,29 +237,143 @@ const C={
 const Q=[];for(const ch of [7,8,9,11])C[ch].forEach(x=>Q.push({ch,t:x[0],a:x[1],w:x[2]}));
 const opts=(q,i)=>{if(!Array.isArray(q.a))return[["صح",q.a===1],["خطأ",q.a===0]];const o=q.a.map((t,k)=>[t,k===0]);const last=o.filter(x=>x[0].startsWith("جميع")),r=o.filter(x=>!x[0].startsWith("جميع"));const n=r.length;for(let k=n-1;k>0;k--){const j=(i*7+k*3+1)%(k+1);[r[k],r[j]]=[r[j],r[k]]}return r.concat(last)};
 const $=id=>document.getElementById(id);
-let ans={},tab=0,wrongSet=null;
-try{ans=JSON.parse(localStorage.getItem("gb102"))||{}}catch(e){}
+let mode="train",tab=0,wrongSet=null,pos=0,examAns={},examDone=false,timerId=null,secondsLeft=0;
+let ans={};try{ans=JSON.parse(localStorage.getItem("gb102"))||{}}catch(e){}
 const save=()=>{try{localStorage.setItem("gb102",JSON.stringify(ans))}catch(e){}};
+const curAns=()=>mode==="exam"?examAns:ans;
 const isWrong=i=>ans[i]!==undefined&&!opts(Q[i],i)[ans[i]]?.[1];
 function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
-function visible(){return Q.map((q,i)=>i).filter(i=>wrongSet?wrongSet.has(i):(!tab||Q[i].ch===tab))}
-function score(){const ids=visible(),done=ids.filter(i=>ans[i]!==undefined),ok=done.filter(i=>opts(Q[i],i)[ans[i]]?.[1]);
-$("score").textContent=`نتيجتك: ${ok.length} صحيحة من ${done.length} مجابة، والمجموع ${ids.length} سؤال`;
-$("progress-fill").style.width=(ids.length?done.length/ids.length*100:0)+"%";
-$("wrong-count").textContent=Q.map((q,i)=>i).filter(isWrong).length}
-function card(i){const q=Q[i],d=el("div","","q");const meta=el("div","","meta");meta.append(el("span","سؤال "+(i+1),"num"),el("span","الفصل "+q.ch,"ch"));d.append(meta);d.append(el("h2",q.t));const o=opts(q,i);const L=["أ","ب","ج","د"];
-o.forEach(([t,ok],k)=>{const b=el("button");const lt=el("span",L[k],"letter"),tx=el("span",t);b.append(lt,tx);if(ans[i]!==undefined){b.disabled=true;if(ok){b.className="ok";lt.textContent="✓"}else if(ans[i]===k){b.className="no";lt.textContent="✗"}}
-b.onclick=()=>{ans[i]=k;save();d.replaceWith(card(i));score()};d.append(b)});
-if(ans[i]!==undefined&&q.w)d.append(el("div","💡 "+q.w,"why"));return d}
-function draw(){const ids=visible();$("list").replaceChildren(...(ids.length?ids.map(card):[el("p","مفيش أسئلة هنا 🎉")]));
-[...$("tabs").children].forEach(b=>b.setAttribute("aria-pressed",+b.dataset.ch===tab&&!wrongSet));
-$("show-all").hidden=!wrongSet;score()}
-[[0,"الكل"],[7,"الفصل 7"],[8,"الفصل 8"],[9,"الفصل 9"],[11,"الفصل 11"]].forEach(([c,n])=>{const b=el("button",n);b.dataset.ch=c;b.onclick=()=>{tab=c;wrongSet=null;draw()};$("tabs").append(b)});
-$("reset").onclick=()=>{if(!confirm("متأكد؟ هتتمسح كل إجاباتك وتبدأ من الصفر."))return;ans={};wrongSet=null;tab=0;save();draw();scrollTo(0,0)};
-$("redo-wrong").onclick=()=>{const wrong=Q.map((q,i)=>i).filter(isWrong);
-if(!wrong.length){alert("مفيش أسئلة غلط لحد دلوقتي 🎉");return}
-wrong.forEach(i=>delete ans[i]);wrongSet=new Set(wrong);save();draw();scrollTo(0,0)};
-$("show-all").onclick=()=>{wrongSet=null;draw();scrollTo(0,0)};
+function ids(){return Q.map((q,i)=>i).filter(i=>wrongSet?wrongSet.has(i):(!tab||Q[i].ch===tab))}
+function score(){
+  const list=ids(),a=curAns(),done=list.filter(i=>a[i]!==undefined);
+  if(mode==="train"){
+    const ok=done.filter(i=>opts(Q[i],i)[a[i]]?.[1]);
+    $("score").textContent=`نتيجتك: ${ok.length} صحيحة من ${done.length} مجابة، والمجموع ${list.length} سؤال`;
+  }else{
+    $("score").textContent=examDone?"انتهى الامتحان — دي نتيجتك تحت 👇":`جاوبت ${done.length} من ${list.length} سؤال — الإجابات الصح هتظهر بعد ما تخلص`;
+  }
+  $("progress-fill").style.width=(list.length?done.length/list.length*100:0)+"%";
+  $("wrong-count").textContent=Q.map((q,i)=>i).filter(isWrong).length;
+}
+function card(i){
+  const q=Q[i],d=el("div","","q"),a=curAns();
+  const meta=el("div","","meta");
+  meta.append(el("span","سؤال "+(i+1),"num"),el("span","الفصل "+q.ch,"ch"));
+  d.append(meta);d.append(el("h2",q.t));
+  const o=opts(q,i),L=["أ","ب","ج","د"],reveal=(mode==="train"&&a[i]!==undefined)||examDone;
+  o.forEach(([t,ok],k)=>{
+    const b=el("button"),lt=el("span",L[k],"letter"),tx=el("span",t);
+    b.append(lt,tx);
+    if(reveal&&a[i]!==undefined){
+      b.disabled=true;
+      if(ok){b.className="ok";lt.textContent="✓"}
+      else if(a[i]===k){b.className="no";lt.textContent="✗"}
+    }else if(a[i]===k){b.className="picked"}
+    b.onclick=()=>{
+      if(mode==="train"&&ans[i]!==undefined)return;
+      if(mode==="exam"&&examDone)return;
+      a[i]=k;if(mode==="train")save();
+      draw();
+    };
+    d.append(b);
+  });
+  if(reveal&&a[i]!==undefined&&q.w)d.append(el("div","💡 "+q.w,"why"));
+  return d;
+}
+function resultCard(){
+  const list=ids(),done=list.filter(i=>examAns[i]!==undefined);
+  const ok=done.filter(i=>opts(Q[i],i)[examAns[i]]?.[1]).length;
+  const wrong=done.length-ok,blank=list.length-done.length;
+  const pct=list.length?Math.round(ok/list.length*100):0;
+  const d=el("div","","");d.id="result";
+  const face=pct>=85?"🏆":pct>=70?"🎉":pct>=50?"💪":"📚";
+  d.append(el("div",face,"big"),el("div",pct+"%","big"));
+  d.append(el("p",pct>=85?"ممتاز! جاهز للفاينل":pct>=70?"جيد جدًا، قربت":pct>=50?"كويس، راجع الغلطات وهتتحسن":"متقلقش، راجع وركز على الغلطات"));
+  const st=el("div","","stats");
+  st.append(el("span","✅ صح: "+ok,"stat"),el("span","❌ غلط: "+wrong,"stat"),el("span","⬜ بدون إجابة: "+blank,"stat"));
+  d.append(st);
+  d.append(el("p","تقدر تتنقل بين الأسئلة تحت عشان تراجع إجاباتك والشرح."));
+  return d;
+}
+function draw(){
+  const list=ids();
+  if(pos>=list.length)pos=Math.max(0,list.length-1);
+  const stage=$("stage");stage.replaceChildren();
+  if(mode==="exam"&&examDone)stage.append(resultCard());
+  if(list.length)stage.append(card(list[pos]));
+  else stage.append(el("p","مفيش أسئلة هنا 🎉"));
+  $("counter").textContent=list.length?`السؤال ${pos+1} من ${list.length}`:"";
+  $("prev").disabled=pos<=0;
+  $("next").disabled=pos>=list.length-1;
+  const a=curAns(),dots=$("dots");dots.replaceChildren();
+  list.forEach((qi,idx)=>{
+    const b=el("button",String(qi+1));
+    if(idx===pos)b.className="cur";
+    else if(a[qi]!==undefined){
+      if(mode==="train"||examDone)b.className=opts(Q[qi],qi)[a[qi]]?.[1]?"ok":"no";
+      else b.className="picked";
+    }
+    b.onclick=()=>{pos=idx;draw();window.scrollTo({top:0,behavior:"smooth"})};
+    dots.append(b);
+  });
+  [...$("tabs").children].forEach(b=>b.setAttribute("aria-pressed",+b.dataset.ch===tab&&!wrongSet));
+  $("show-all").hidden=!wrongSet;
+  $("finish").hidden=!(mode==="exam"&&!examDone);
+  $("reset").hidden=mode==="exam";
+  $("redo-wrong").hidden=mode==="exam";
+  $("timer").hidden=!(mode==="exam"&&!examDone);
+  score();
+}
+function fmt(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+function startTimer(){
+  stopTimer();
+  secondsLeft=Math.max(60,Math.round(ids().length*36));
+  const t=$("timer");t.textContent="⏱️ الوقت المتبقي: "+fmt(secondsLeft);t.classList.remove("low");
+  timerId=setInterval(()=>{
+    secondsLeft--;
+    t.textContent="⏱️ الوقت المتبقي: "+fmt(Math.max(0,secondsLeft));
+    if(secondsLeft<=60)t.classList.add("low");
+    if(secondsLeft<=0){stopTimer();finishExam(true)}
+  },1000);
+}
+function stopTimer(){if(timerId){clearInterval(timerId);timerId=null}}
+function setMode(m){
+  mode=m;wrongSet=null;pos=0;examDone=false;
+  $("mode-train").setAttribute("aria-pressed",m==="train");
+  $("mode-exam").setAttribute("aria-pressed",m==="exam");
+  if(m==="exam"){examAns={};startTimer()}else stopTimer();
+  draw();
+}
+function finishExam(auto){
+  if(examDone)return;
+  const list=ids(),done=list.filter(i=>examAns[i]!==undefined);
+  if(!auto&&done.length<list.length&&!confirm(`لسه فيه ${list.length-done.length} سؤال من غير إجابة. متأكد إنك عاوز تنهي الامتحان؟`))return;
+  examDone=true;stopTimer();pos=0;draw();window.scrollTo({top:0,behavior:"smooth"});
+}
+[[0,"الكل"],[7,"الفصل 7"],[8,"الفصل 8"],[9,"الفصل 9"],[11,"الفصل 11"]].forEach(([c,n])=>{
+  const b=el("button",n);b.dataset.ch=c;
+  b.onclick=()=>{tab=c;wrongSet=null;pos=0;if(mode==="exam"&&!examDone){examAns={};startTimer()}draw()};
+  $("tabs").append(b);
+});
+$("mode-train").onclick=()=>setMode("train");
+$("mode-exam").onclick=()=>setMode("exam");
+$("finish").onclick=()=>finishExam(false);
+$("prev").onclick=()=>{if(pos>0){pos--;draw()}};
+$("next").onclick=()=>{if(pos<ids().length-1){pos++;draw()}};
+document.addEventListener("keydown",e=>{
+  if(e.key==="ArrowLeft")$("next").click();
+  if(e.key==="ArrowRight")$("prev").click();
+});
+$("reset").onclick=()=>{
+  if(!confirm("متأكد؟ هتتمسح كل إجاباتك وتبدأ من الصفر."))return;
+  ans={};wrongSet=null;tab=0;pos=0;save();draw();window.scrollTo({top:0,behavior:"smooth"});
+};
+$("redo-wrong").onclick=()=>{
+  const wrong=Q.map((q,i)=>i).filter(isWrong);
+  if(!wrong.length){alert("مفيش أسئلة غلط لحد دلوقتي 🎉");return}
+  wrong.forEach(i=>delete ans[i]);wrongSet=new Set(wrong);pos=0;save();draw();window.scrollTo({top:0,behavior:"smooth"});
+};
+$("show-all").onclick=()=>{wrongSet=null;pos=0;draw()};
 draw();
 </script>
 </body>
