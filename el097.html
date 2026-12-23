@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>120 سؤال مراجعة EL097 | مراجعات الفاينل</title>
+<meta name="description" content="اختبار تدريبي من 120 سؤال على مادة EL097 الإنجليزية، مع وضع امتحان وملف ملخص للتحميل.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f8;--card:#fff;--tx:#17202e;--mut:#46536b;--line:#dbe2ef;--ac:#0e7c86;--ac-d:#0a5c64;--red:#e5484d;--amber:#f59e0b;--ok:#147a43;--okb:#e2f5ea;--no:#b3261e;--nob:#fce8e6;--grad:linear-gradient(135deg,#0e7c86 0%,#1450b4 100%);--shadow:0 2px 10px rgba(20,50,100,.08)}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1118;--card:#171c27;--tx:#e8ebf2;--mut:#9aa6bb;--line:#283144;--ac:#2dd4bf;--ac-d:#2dd4bf;--ok:#6fd39a;--okb:#143524;--no:#ff9c94;--nob:#43201e;--shadow:0 2px 10px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}
+body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--tx);font:17px/1.8 "Cairo",system-ui,"Segoe UI",Tahoma,sans-serif}
+header{background:var(--grad);color:#fff;padding:36px 16px 30px;text-align:center;border-radius:0 0 28px 28px;box-shadow:var(--shadow)}
+header h1{margin:0;font-size:1.9rem;font-weight:800;line-height:1.4}
+header p{margin:6px 0 0;opacity:.92}
+header .logo{background:#fff;border-radius:18px;padding:10px 20px;display:inline-block;margin-bottom:16px;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+header .logo img{height:62px;display:block}
+main{max-width:800px;margin:auto;padding:20px 14px 44px}
+.toolbar{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow);position:sticky;top:10px;z-index:5}
+#score{font-weight:800;font-size:1.05rem;text-align:center}
+#progress{height:12px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0 14px}
+#progress>div{height:100%;width:0;background:var(--grad);border-radius:99px;transition:width .35s}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px}
+button{font:inherit;font-weight:700;color:var(--tx);background:var(--bg);border:2px solid var(--line);border-radius:99px;padding:7px 18px;cursor:pointer;transition:all .15s}
+button:hover{border-color:var(--ac);transform:translateY(-1px)}
+button:active{transform:translateY(0)}
+button:disabled{cursor:default;transform:none}
+nav button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#fff;box-shadow:0 3px 10px rgba(14,124,134,.35)}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.actions>*{text-align:center;border-radius:14px;padding:11px 10px;font-weight:800;font-size:.98rem}
+.actions .dl{grid-column:1/-1;background:var(--grad);color:#fff;text-decoration:none;box-shadow:0 3px 12px rgba(20,80,180,.35)}
+.actions .primary{background:var(--red);border-color:var(--red);color:#fff}
+.actions .warn{background:var(--amber);border-color:var(--amber);color:#fff}
+.actions #show-all{grid-column:1/-1}
+@media (max-width:520px){.actions{grid-template-columns:1fr}.actions .dl,.actions #show-all{grid-column:auto}header h1{font-size:1.55rem}}
+.q{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:16px;box-shadow:var(--shadow)}
+.q .meta{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.q .num{background:var(--grad);color:#fff;font-weight:800;border-radius:10px;padding:1px 12px;font-size:.92rem}
+.q .ch{font-size:.82rem;color:var(--ac-d);background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:1px 12px;font-weight:700}
+.q h2{font-size:1.08rem;margin:0 0 12px;line-height:1.7}
+.q button{display:flex;align-items:center;gap:10px;width:100%;text-align:right;margin-top:9px;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:600}
+.q button:hover:not(:disabled){border-color:var(--ac);background:var(--card)}
+.q button .letter{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem}
+.q button.ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}
+.q button.ok .letter{background:var(--ok);border-color:var(--ok);color:#fff}
+.q button.no{background:var(--nob);border-color:var(--no);color:var(--no)}
+.q button.no .letter{background:var(--no);border-color:var(--no);color:#fff}
+.why{margin-top:12px;font-size:.95rem;color:var(--mut);background:var(--bg);border-right:4px solid var(--ac);border-radius:10px;padding:9px 14px}
+.subject{display:block;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin-top:16px;text-decoration:none;color:var(--tx);box-shadow:var(--shadow);transition:all .15s}
+a.subject:hover{border-color:var(--ac);transform:translateY(-2px)}
+.subject h2{margin:0 0 6px;font-size:1.3rem}
+.subject p{margin:0;color:var(--mut)}
+.subject .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.subject .chip{font-size:.85rem;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:2px 14px}
+.subject.soon{opacity:.55}
+footer{text-align:center;padding:20px 16px 26px;font-size:.92rem;color:var(--mut);border-top:1px solid var(--line);margin-top:34px}
+footer .social{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:9px}
+footer .social a{display:inline-flex;align-items:center;gap:8px;color:var(--tx);text-decoration:none;font-weight:800;background:var(--card);border:2px solid var(--line);border-radius:99px;padding:8px 20px;transition:all .15s}
+footer .social a:hover{border-color:var(--ac);transform:translateY(-1px)}
+footer svg{width:18px;height:18px;fill:currentColor}
+.ic{vertical-align:-4px;flex:0 0 auto}
+button .ic,a .ic{margin-inline-end:7px}
+h1 .ic{vertical-align:-3px;margin-inline-end:8px}
+
+.modebar{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+.modebar button{flex:1;max-width:220px;padding:10px}
+.modebar button[aria-pressed=true]{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 3px 12px rgba(20,80,180,.35)}
+#timer{font-weight:800;text-align:center;font-size:1.15rem;margin-bottom:6px}
+#timer.low{color:var(--red)}
+.qnav{display:flex;gap:10px;margin-top:16px}
+.qnav button{flex:1;padding:12px;font-size:1.02rem}
+.qnav .next{background:var(--ac);border-color:var(--ac);color:#fff}
+.qnav button:disabled{opacity:.45}
+#counter{text-align:center;color:var(--mut);font-weight:700;margin-top:10px}
+#dots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+#dots button{width:38px;height:38px;padding:0;border-radius:12px;font-size:.85rem;background:var(--card)}
+#dots button.cur{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac)}
+#dots button.ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}
+#dots button.no{background:var(--nob);border-color:var(--no);color:var(--no)}
+#dots button.picked{background:var(--bg);border-color:var(--ac);color:var(--ac-d)}
+.q button.picked{border-color:var(--ac);background:var(--card)}
+.q button.picked .letter{background:var(--ac);border-color:var(--ac);color:#fff}
+#result{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 18px;margin-top:16px;box-shadow:var(--shadow)}
+#result .big{font-size:2.6rem;font-weight:800;line-height:1.2}
+#result .stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:14px 0}
+#result .stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 18px;font-weight:800}
+.toolbar{position:static}
+.qnav{justify-content:center}
+.qnav button{flex:0 1 190px;padding:11px 18px;border-radius:14px}
+.qnav button:disabled{opacity:.38;filter:grayscale(.6);box-shadow:none}
+.qnav button:disabled:hover{transform:none;border-color:var(--line)}
+#panel{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow)}
+#panel[hidden]{display:none}
+.jump{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.jump input{font:inherit;font-weight:700;width:110px;text-align:center;padding:8px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--tx)}
+.jump input:focus{outline:none;border-color:var(--ac)}
+.legend{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;color:var(--mut);font-size:.88rem;font-weight:700;margin:8px 0 4px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:5px;vertical-align:-2px;margin-inline-end:5px;border:2px solid var(--line)}
+.legend .lg-ok{background:var(--okb);border-color:var(--ok)}
+.legend .lg-no{background:var(--nob);border-color:var(--no)}
+.legend .lg-pick{background:var(--bg);border-color:var(--ac)}
+#toggle-panel{width:100%;margin-top:16px;padding:11px;border-radius:14px}
+#result .big svg{width:54px;height:54px;color:var(--ac)}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+@media (max-width:560px){.choices{grid-template-columns:1fr}}
+.choice{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:30px 18px;text-align:center;text-decoration:none;color:var(--tx);box-shadow:var(--shadow);cursor:pointer;font:inherit;transition:all .15s;width:100%}
+.choice:hover{border-color:var(--ac);transform:translateY(-3px)}
+.choice .ic{width:46px;height:46px;color:var(--ac);margin-bottom:10px}
+.choice h2{margin:0 0 6px;font-size:1.3rem}
+.choice p{margin:0;color:var(--mut);font-size:.95rem}
+.topbar{display:flex;gap:10px;align-items:center;margin-bottom:14px}
+.topbar .spacer{flex:1}
+.topbar button{border-radius:14px;padding:10px 18px}
+#settings-btn{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 3px 12px rgba(20,80,180,.35)}
+#timer{margin:0;font-size:1.05rem}
+#settings{margin-bottom:16px}
+#settings[hidden]{display:none}
+#finish{width:100%;margin-top:14px;padding:12px;border-radius:14px;background:var(--red);border-color:var(--red);color:#fff;font-weight:800}
+#finish[hidden]{display:none}
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><img src="aou-logo.jpg" alt="شعار الجامعة العربية المفتوحة - مصر"></div>
+<h1><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>120 سؤال مراجعة EL097</h1>
+<p>إنجليزي — سؤال بسؤال، تدريب أو امتحان</p>
+</header>
+<main>
+<section id="landing">
+<div class="choices">
+<a class="choice" href="EL097.pdf" download>
+<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+<h2>تحميل المذاكرة</h2>
+<p>ملخص شامل للمادة في ملف PDF، حمّله وذاكر منه على طول</p>
+</a>
+<button class="choice" id="enter-quiz" type="button">
+<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+<h2>تمارين وأسئلة</h2>
+<p>120 سؤال جرامر وكلمات وكتابة، بوضع تدريب ووضع امتحان</p>
+</button>
+</div>
+</section>
+<section id="quiz-screen" hidden>
+<div class="topbar">
+<button id="back"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>رجوع</button>
+<div class="spacer"></div>
+<div id="timer" hidden></div>
+<button id="settings-btn" aria-expanded="false"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>النتيجة والإعدادات</button>
+</div>
+<div class="toolbar" id="settings" hidden>
+<div class="modebar">
+<button id="mode-train" aria-pressed="true"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>وضع التدريب</button>
+<button id="mode-exam" aria-pressed="false"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>وضع الامتحان</button>
+</div>
+<div id="score" aria-live="polite"></div>
+<div id="progress"><div id="progress-fill"></div></div>
+<nav id="tabs"></nav>
+<div class="actions">
+<a class="dl" href="EL097.pdf" download><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>تحميل ملف المذاكرة PDF</a>
+<button id="reset" class="primary"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>إعادة كل الأسئلة</button>
+<button id="redo-wrong" class="warn"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>إعادة اللي غلطت فيها (<span id="wrong-count">0</span>)</button>
+<button id="show-all" hidden><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>عرض كل الأسئلة</button>
+</div>
+</div>
+<div id="stage"></div>
+<button id="finish" hidden><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>إنهاء الامتحان وعرض النتيجة</button>
+<div class="qnav">
+<button id="prev"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>السابق</button>
+<button id="next" class="next">التالي<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+</div>
+<div id="counter"></div>
+<button id="toggle-panel" aria-expanded="false"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>التنقل بين الأسئلة</button>
+<div id="panel" hidden>
+<div class="jump">
+<label for="jump-input"><b>اذهب إلى سؤال رقم:</b></label>
+<input id="jump-input" type="number" min="1" max="120" inputmode="numeric" placeholder="مثال: 25">
+<button id="jump-go">اذهب</button>
+</div>
+<div class="legend"><span><i class="lg-ok"></i>إجابة صحيحة</span><span><i class="lg-no"></i>إجابة خاطئة</span><span><i class="lg-pick"></i>تم اختيار إجابة</span><span><i></i>غير مجاب</span></div>
+<div id="dots"></div>
+</div>
+<p style="color:var(--mut);margin-top:18px;text-align:center">الأسئلة للتدريب فقط، وليست أسئلة امتحان متوقعة.</p>
+</section>
+</main>
+
+<footer>
+<div class="social">
+<a href="https://github.com/amr5haled" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg> GitHub</a>
+<a href="https://wa.me/amr_el7ag" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87Zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg> @Amr_el7ag</a>
+</div>
+<div>مراجعات الفاينل — بالتوفيق يا أبطال</div>
+<div style="font-size:.88rem;margin-top:6px">موقع شخصي من إعداد الطالب عمرو لمساعدة زملائه، وليس موقعًا رسميًا للجامعة العربية المفتوحة ولا يمثلها.</div>
+</footer>
+
+<script>
+const ITEMS=[{"num": 1, "meeting": 1, "question": "Choose the correct answer: What's your name?", "options": ["I am from Lebanon.", "My name is Malak.", "I am 23 years old.", "My job is a chef."], "correct": 1, "explanation": "سؤال الاسم إجابته My name is + الاسم، زي المثال في المصدر: My name is Malak."}, {"num": 2, "meeting": 1, "question": "Complete: I ___ from Lebanon.", "options": ["is", "are", "am", "be"], "correct": 2, "explanation": "مع الضمير I بنستخدم am من فعل be، فبنقول I am from Lebanon."}, {"num": 3, "meeting": 1, "question": "Choose the correct answer: Where are you from?", "options": ["I am Chinese.", "I speak Italian.", "My major is Media.", "I am from Lebanon."], "correct": 3, "explanation": "سؤال Where are you from? بيسأل عن البلد، فالإجابة I am from + اسم البلد."}, {"num": 4, "meeting": 1, "question": "True or False: 'My nationality is Egyptian.' is a correct answer to 'What's your nationality?'", "options": ["True", "False"], "correct": 0, "explanation": "صح، لأن سؤال الجنسية إجابته My nationality is + الجنسية، زي Egyptian في المصدر."}, {"num": 5, "meeting": 1, "question": "Choose the correct answer: How old are you?", "options": ["I am twenty years old.", "I live in Sinai.", "I study Computer Studies.", "My language is Arabic."], "correct": 0, "explanation": "سؤال How old are you? عن العمر، والإجابة I am + الرقم + years old."}, {"num": 6, "meeting": 1, "question": "Complete: My job is ___ engineer.", "options": ["a", "an", "the jobs", "are"], "correct": 1, "explanation": "قبل وظيفة تبدأ بصوت متحرك زي engineer بنستخدم an، والمصدر فيه: My work is an engineer."}, {"num": 7, "meeting": 1, "question": "Complete: I work as ___ teacher.", "options": ["an", "are", "a", "is"], "correct": 2, "explanation": "قبل وظيفة تبدأ بصوت ساكن زي teacher بنستخدم a، والمصدر فيه: I work as a teacher."}, {"num": 8, "meeting": 1, "question": "True or False: 'How old are you?' asks about a person's job.", "options": ["True", "False"], "correct": 1, "explanation": "غلط، سؤال How old are you? بيسأل عن العمر، والسؤال عن الشغل هو What's your job? أو What do you do?"}, {"num": 9, "meeting": 1, "question": "Choose the correct answer: What's your language?", "options": ["My address is Nasr City.", "My hobby is reading.", "I am from Cairo.", "My language is Arabic."], "correct": 3, "explanation": "سؤال اللغة إجابته My language is + اسم اللغة، زي Arabic في المصدر."}, {"num": 10, "meeting": 1, "question": "Complete: Which languages do you speak? I speak Japanese ___ Chinese.", "options": ["and", "is", "are", "am"], "correct": 0, "explanation": "لما نتكلم عن لغتين بنربطهم بـ and، زي المثال: I speak Japanese and Chinese."}, {"num": 11, "meeting": 1, "question": "Choose the correct answer: Where do you live?", "options": ["My major is Media.", "I live in Sinai.", "I am 23 years old.", "My name is Malak."], "correct": 1, "explanation": "سؤال Where do you live? عن مكان السكن، والإجابة I live in + المدينة أو المكان."}, {"num": 12, "meeting": 1, "question": "True or False: 'What's your address?' can be answered with 'My address is Nasr City.'", "options": ["True", "False"], "correct": 0, "explanation": "صح، ده نفس مثال المصدر للسؤال عن العنوان."}, {"num": 13, "meeting": 1, "question": "Choose the correct answer: What's your major?", "options": ["I speak Italian.", "My favorite dish is pizza.", "My major is Media.", "I am Chinese."], "correct": 2, "explanation": "سؤال What's your major? عن التخصص الدراسي، والإجابة My major is + التخصص."}, {"num": 14, "meeting": 1, "question": "Complete: What do you study? I ___ Computer Studies.", "options": ["am", "is", "are", "study"], "correct": 3, "explanation": "مع I الفعل بييجي في صورته الأساسية study من غير s، زي مثال المصدر."}, {"num": 15, "meeting": 1, "question": "Complete: My favorite dishes ___ pizza and pasta.", "options": ["are", "is", "am", "be"], "correct": 0, "explanation": "كلمة dishes جمع، فبنستخدم are، والمصدر بيقول My favorite dishes are لطبقين."}, {"num": 16, "meeting": 1, "question": "True or False: 'What is your hobby?' asks about more than one hobby.", "options": ["True", "False"], "correct": 1, "explanation": "غلط، hobby مفرد فالسؤال عن هواية واحدة، والسؤال عن أكتر من هواية هو What are your hobbies?"}, {"num": 17, "meeting": 1, "question": "Complete: She ___ happy.", "options": ["am", "is", "are", "be"], "correct": 1, "explanation": "مع she بنستخدم is من فعل be، زي مثال المصدر: Aya is happy."}, {"num": 18, "meeting": 1, "question": "Which word is an adjective?", "options": ["teacher", "swim", "expensive", "October"], "correct": 2, "explanation": "الصفة بتوصف الاسم، وكلمة expensive صفة زي ما في المصدر: The phone is expensive."}, {"num": 19, "meeting": 1, "question": "Which word is a verb?", "options": ["book", "happy", "morning", "play"], "correct": 3, "explanation": "الفعل بيدل على حركة أو عمل، وكلمة play من أمثلة الأفعال في المصدر."}, {"num": 20, "meeting": 1, "question": "True or False: Winter, Summer, Fall, and Spring are the seasons of the year.", "options": ["True", "False"], "correct": 0, "explanation": "صح، المصدر بيذكر فصول السنة الأربعة: Winter وSummer وFall وSpring."}, {"num": 21, "meeting": 2, "question": "At a wedding, the woman who gets married is the ___.", "options": ["bride", "groom", "guest", "venue"], "correct": 0, "explanation": "العروسة في الفرح اسمها bride، والعريس groom، زي كلمات Unit 4."}, {"num": 22, "meeting": 2, "question": "At a wedding, the man who gets married is the ___.", "options": ["bride", "groom", "baby", "graduate"], "correct": 1, "explanation": "العريس في الفرح اسمه groom من كلمات Unit 4."}, {"num": 23, "meeting": 2, "question": "The place where a wedding happens is the wedding ___.", "options": ["invitation", "costume", "venue", "concert"], "correct": 2, "explanation": "مكان إقامة الفرح اسمه venue، والمصدر فيه wedding venue."}, {"num": 24, "meeting": 2, "question": "True or False: A concert is a musical party.", "options": ["True", "False"], "correct": 0, "explanation": "صح، المصدر بيعرّف concert إنها musical party يعني حفلة موسيقية."}, {"num": 25, "meeting": 2, "question": "Complete: Ali talks to his mom every day. He talks to ___ in the morning.", "options": ["she", "his", "he", "her"], "correct": 3, "explanation": "كلمة mom مؤنث ومفعول به هنا، فبنستخدم ضمير المفعول her."}, {"num": 26, "meeting": 2, "question": "Complete: Mona loves her husband, so she buys ___ a gift.", "options": ["him", "her", "his", "she"], "correct": 0, "explanation": "كلمة husband مذكر ومفعول به، فبنستخدم ضمير المفعول him."}, {"num": 27, "meeting": 2, "question": "Complete: Aliaa has 4 children, and she loves ___ very much.", "options": ["they", "them", "he", "she"], "correct": 1, "explanation": "الأطفال جمع ومفعول به، فبنستخدم them وهي ضمير مفعول للجمع."}, {"num": 28, "meeting": 2, "question": "True or False: 'His' is an object pronoun, as in 'I talk to his.'", "options": ["True", "False"], "correct": 1, "explanation": "غلط، his صفة ملكية بتيجي قبل الاسم زي his phone، وضمير المفعول للمذكر هو him."}, {"num": 29, "meeting": 2, "question": "Complete: Khalid's university is AOU, and ___ major is Computer Studies.", "options": ["her", "it", "his", "them"], "correct": 2, "explanation": "خالد مذكر، فصفة الملكية بتاعته his وبتيجي قبل كلمة major."}, {"num": 30, "meeting": 2, "question": "Complete: Hana plays karate, and ___ coach is excellent.", "options": ["his", "it", "them", "her"], "correct": 3, "explanation": "هنا مؤنث، فصفة الملكية بتاعتها her وبتيجي قبل كلمة coach."}, {"num": 31, "meeting": 2, "question": "Complete: We ___ our grandmother every weekend.", "options": ["visit", "visits", "visiting", "is visit"], "correct": 0, "explanation": "مع we الفعل في المضارع البسيط بييجي من غير s، فبنقول We visit."}, {"num": 32, "meeting": 2, "question": "True or False: 'They don't travel to Dahab every summer.' is a correct negative sentence.", "options": ["True", "False"], "correct": 0, "explanation": "صح، مع they في النفي بنستخدم don't + الفعل في صورته الأساسية travel."}, {"num": 33, "meeting": 2, "question": "Complete: The children ___ Chinese food every month.", "options": ["eats", "eat", "is eat", "eating"], "correct": 1, "explanation": "كلمة children جمع، فالفعل بييجي من غير s: The children eat."}, {"num": 34, "meeting": 2, "question": "Choose the correct question: ___ Sohila and Malak do their assignments on time?", "options": ["Does", "Is", "Do", "Are do"], "correct": 2, "explanation": "الفاعل Sohila and Malak جمع، فالسؤال في المضارع البسيط بيبدأ بـ Do."}, {"num": 35, "meeting": 2, "question": "Choose the short answer: Do they study Graphic Design at AOU? Yes, ___.", "options": ["they does", "they is", "they are study", "they do"], "correct": 3, "explanation": "الإجابة القصيرة المثبتة مع they هي Yes, they do."}, {"num": 36, "meeting": 2, "question": "True or False: 'Water boils at 100 degrees.' talks about a daily routine.", "options": ["True", "False"], "correct": 1, "explanation": "غلط، الجملة دي حقيقة علمية، والمضارع البسيط بيستخدم للحقائق زي ما المصدر بيقول، مش لروتين يومي."}, {"num": 37, "meeting": 2, "question": "A party for a pregnant woman and her baby is a ___.", "options": ["baby shower", "graduation ceremony", "conference", "concert"], "correct": 0, "explanation": "حفلة الست الحامل والبيبي اسمها baby shower من كلمات Unit 4."}, {"num": 38, "meeting": 2, "question": "Complete: I love to ___ Eid with my family.", "options": ["invitation", "celebrate", "venue", "divorce"], "correct": 1, "explanation": "فعل يحتفل هو celebrate، والمصدر فيه I love to celebrate Eid."}, {"num": 39, "meeting": 2, "question": "Halloween is a ___ party where people dress up.", "options": ["wedding", "engagement", "costume", "baby"], "correct": 2, "explanation": "المصدر بيقول Halloween = costume party، يعني حفلة تنكرية الناس بتلبس فيها أزياء."}, {"num": 40, "meeting": 2, "question": "True or False: 'Get married' and 'get divorced' have opposite meanings.", "options": ["True", "False"], "correct": 0, "explanation": "صح، get married يعني يتجوز، وget divorced يعني يتطلق، فهما عكس بعض."}, {"num": 41, "meeting": 3, "question": "Complete: Layla ___ English every Tuesday.", "options": ["study", "studys", "studies", "studying"], "correct": 2, "explanation": "الفعل study بينتهي بحرف ساكن + y، فبنحذف y ونضيف ies مع الفاعل المفرد: studies."}, {"num": 42, "meeting": 3, "question": "Complete: Walaa ___ the dishes after cooking.", "options": ["wash", "washes", "washs", "is wash"], "correct": 1, "explanation": "الفعل wash بينتهي بـ sh، فبنضيف es مع الفاعل المفرد: washes."}, {"num": 43, "meeting": 3, "question": "Complete: Tamer ___ TV at night.", "options": ["watch", "watchs", "watching", "watches"], "correct": 3, "explanation": "الفعل watch بينتهي بـ ch، فبنضيف es مع الفاعل المفرد: watches."}, {"num": 44, "meeting": 3, "question": "True or False: 'Salma doesn't work from Monday to Friday.' is a correct negative sentence.", "options": ["True", "False"], "correct": 0, "explanation": "صح، مع الفاعل المفرد في النفي بنستخدم doesn't + الفعل في صورته الأساسية work."}, {"num": 45, "meeting": 3, "question": "Choose the correct question: ___ Layla study English every Tuesday?", "options": ["Does", "Do", "Is study", "Are"], "correct": 0, "explanation": "الفاعل Layla مفرد، فالسؤال في المضارع البسيط بيبدأ بـ Does وبعده الفعل study من غير s."}, {"num": 46, "meeting": 3, "question": "Choose the short answer: Does your father work at a school? Yes, ___.", "options": ["he do", "he does", "he is work", "he works do"], "correct": 1, "explanation": "الإجابة القصيرة المثبتة مع he هي Yes, he does."}, {"num": 47, "meeting": 3, "question": "Complete: She ___ a car. (have)", "options": ["have", "haves", "has", "is have"], "correct": 2, "explanation": "فعل have مع الفاعل المفرد بيبقى has، دي حالة خاصة في المصدر."}, {"num": 48, "meeting": 3, "question": "True or False: 'He doesn't goes to school every day.' is correct.", "options": ["True", "False"], "correct": 1, "explanation": "غلط، بعد doesn't الفعل بييجي في صورته الأساسية go، فالصح: He doesn't go."}, {"num": 49, "meeting": 3, "question": "Which word is a key word for the present simple?", "options": ["yesterday", "always", "tomorrow", "last week"], "correct": 1, "explanation": "كلمة always من الكلمات الدالة على المضارع البسيط زي usually وoften وsometimes وnever."}, {"num": 50, "meeting": 3, "question": "A person who works with you is your ___.", "options": ["venue", "bride", "co-worker", "graduate"], "correct": 2, "explanation": "زميل الشغل اسمه co-worker، والمصدر بيقول إنها بتساوي colleague."}, {"num": 51, "meeting": 3, "question": "Complete: Aya works ___. She is not a full-timer.", "options": ["full-time", "part-time", "every day time", "always time"], "correct": 1, "explanation": "اللي بيشتغل بعض الوقت بيشتغل part-time، وعكسها full-time، زي مثال المصدر."}, {"num": 52, "meeting": 3, "question": "True or False: 'There are' is used with plural nouns, as in 'There are chairs in the room.'", "options": ["True", "False"], "correct": 0, "explanation": "صح، there are بتستخدم مع الجمع، وthere is مع المفرد، وده موضوع Unit 7."}, {"num": 53, "meeting": 3, "question": "Complete: ___ a library near my house.", "options": ["There are", "There is", "They is", "It are"], "correct": 1, "explanation": "كلمة library مفرد، فبنستخدم There is بمعنى يوجد."}, {"num": 54, "meeting": 3, "question": "Complete: ___ many students in the class.", "options": ["There is", "It is", "There are", "He are"], "correct": 2, "explanation": "كلمة students جمع، فبنستخدم There are بمعنى يوجد."}, {"num": 55, "meeting": 3, "question": "Ahmed wants to borrow a storybook. He goes to the ___.", "options": ["market", "gym", "stadium", "library"], "correct": 3, "explanation": "المكان اللي بنقرأ أو نستعير منه الكتب هو library يعني المكتبة."}, {"num": 56, "meeting": 3, "question": "True or False: A supermarket is a place where people watch a football match.", "options": ["True", "False"], "correct": 1, "explanation": "غلط، السوبر ماركت محل بقالة كبير، والمكان اللي بنتفرج فيه على ماتش كورة هو stadium."}, {"num": 57, "meeting": 3, "question": "Ali has two wheels and pedals on his vehicle. He rides a ___.", "options": ["bicycle", "bus", "train", "subway"], "correct": 0, "explanation": "العجلة ليها عجلتين وبدالات واسمها bicycle."}, {"num": 58, "meeting": 3, "question": "Salma doesn't like noise when she studies. She prefers a ___ place.", "options": ["fast", "attractive", "quiet", "multicultural"], "correct": 2, "explanation": "المكان الهادي من غير دوشة اسمه quiet، وهو مناسب للمذاكرة."}, {"num": 59, "meeting": 3, "question": "The train travels under the city through underground tunnels. It is called the ___.", "options": ["bus", "bicycle", "station", "subway"], "correct": 3, "explanation": "القطار اللي بيمشي تحت المدينة في أنفاق اسمه subway يعني المترو."}, {"num": 60, "meeting": 3, "question": "True or False: A multicultural city has people from many different countries living in it.", "options": ["True", "False"], "correct": 0, "explanation": "صح، المدينة multicultural فيها ناس من بلاد كتير مختلفة عايشين فيها."}, {"num": 61, "meeting": 4, "question": "After driving for six hours across the sand, we finally saw palm trees and camels in the middle of the __________.", "options": ["desert", "ocean", "lake", "island"], "correct": 0, "explanation": "الصحراء هي المكان الرملي الواسع، وكلمة desert تعني صحراء، وتناسب الرمال والجمال."}, {"num": 62, "meeting": 4, "question": "The hikers reached the top of the highest __________ in the country after climbing for three days.", "options": ["beach", "lake", "mountain", "coast"], "correct": 2, "explanation": "كلمة mountain تعني جبل، ونصل إلى قمته بعد التسلق."}, {"num": 63, "meeting": 4, "question": "You need to show your passport when you cross the __________ between two countries.", "options": ["features", "borders", "plants", "seasons"], "correct": 1, "explanation": "كلمة borders تعني حدود، ونعبر حدود الدول بجواز السفر."}, {"num": 64, "meeting": 4, "question": "Let's check the __________ forecast on our phones before deciding whether to have our picnic in the park tomorrow.", "options": ["season", "climate", "temperature", "weather"], "correct": 3, "explanation": "عبارة weather forecast تعني نشرة الطقس، وهي التي نراجعها قبل نزهة الغد."}, {"num": 65, "meeting": 4, "question": "The most impressive __________ of this new smartphone is its camera, which takes clear photos even in the dark.", "options": ["border", "season", "feature", "climate"], "correct": 2, "explanation": "كلمة feature تعني ميزة أو خاصية، والكاميرا ميزة في الهاتف."}, {"num": 66, "meeting": 4, "question": "Monkeys live high in the wet, leafy trees of the __________ where it rains almost every afternoon.", "options": ["rainforest", "desert", "beach", "coast"], "correct": 0, "explanation": "الغابة المطيرة rainforest مكان رطب كثير المطر والأشجار."}, {"num": 67, "meeting": 4, "question": "The ferry takes forty-five minutes to carry passengers from the mainland across the water to the __________.", "options": ["mountain", "desert", "border", "island"], "correct": 3, "explanation": "الجزيرة island أرض يحيط بها الماء، ونصل إليها بالعبّارة."}, {"num": 68, "meeting": 4, "question": "Every weekend, Mark puts on his boots and backpack and goes __________ along the rocky trails outside town.", "options": ["sunny", "hiking", "tropical", "natural"], "correct": 1, "explanation": "كلمة hiking تعني المشي لمسافات طويلة في الطبيعة، وتناسب الحذاء والحقيبة والمسارات."}, {"num": 69, "meeting": 4, "question": "Unlike daily weather changes, a region's __________ describes its typical rainfall and heat patterns over many decades.", "options": ["climate", "border", "feature", "temperature"], "correct": 0, "explanation": "المناخ climate هو نمط الطقس المعتاد في منطقة عبر سنوات طويلة، وليس طقس يوم واحد."}, {"num": 70, "meeting": 4, "question": "Which sentence is written correctly?", "options": ["my sister lives in cairo.", "My Sister lives in cairo.", "My sister lives in Cairo.", "my Sister lives in Cairo."], "correct": 2, "explanation": "نبدأ الجملة بحرف كبير، واسم المدينة Cairo اسم علم فيبدأ بحرف كبير، أما sister فليست اسم علم."}, {"num": 71, "meeting": 4, "question": "Which sentence uses punctuation correctly?", "options": ["Where are you going.", "Where are you going?", "Where are you going!", "Where are you going,"], "correct": 1, "explanation": "الجملة سؤال يبدأ بـ Where، لذلك تنتهي بعلامة استفهام ؟"}, {"num": 72, "meeting": 4, "question": "Which sentence uses commas correctly?", "options": ["I bought, apples, oranges, and bananas.", "I ,bought, apples oranges, and bananas.", "I bought apples oranges, and bananas.", "I bought apples, oranges, and bananas."], "correct": 3, "explanation": "نضع فواصل بين عناصر القائمة: apples, oranges, and bananas."}, {"num": 73, "meeting": 4, "question": "This is __________ notebook; she left it on the desk after class.", "options": ["Sarahs", "Sarahs'", "Sarah's", "Sarah"], "correct": 2, "explanation": "لإظهار الملكية لاسم مفرد مثل Sarah نضيف 's فنكتب Sarah's."}, {"num": 74, "meeting": 4, "question": "We wanted to go hiking in the mountains, __________ we packed warm jackets and plenty of water.", "options": ["so", "or", "but", "nor"], "correct": 0, "explanation": "كلمة so من كلمات FANBOYS وتفيد النتيجة: أردنا المشي، لذلك حزمنا الملابس والماء."}, {"num": 75, "meeting": 4, "question": "Which complex sentence is punctuated correctly?", "options": ["Because I want to travel to America I learn English.", "Because, I want to travel to America I learn English.", "I learn English, because I want to travel to America.", "Because I want to travel to America, I learn English."], "correct": 3, "explanation": "عندما تبدأ الجملة بأداة ربط مثل Because نضع فاصلة بعد الجزء الأول ثم نكمل الجملة الرئيسية."}, {"num": 76, "meeting": 4, "question": "True or False: The opposite of 'natural' is 'manmade'.", "options": ["True", "False"], "correct": 0, "explanation": "صحيح، ففي مفردات الوحدة natural عكسها manmade أي من صنع الإنسان."}, {"num": 77, "meeting": 4, "question": "True or False: 'Scenery' means the same as 'view'.", "options": ["True", "False"], "correct": 0, "explanation": "صحيح، فكلمة scenery تعني المنظر، وهي مرادفة لكلمة view."}, {"num": 78, "meeting": 4, "question": "True or False: A simple sentence has two independent clauses joined by a FANBOYS word.", "options": ["True", "False"], "correct": 1, "explanation": "خطأ، الجملة البسيطة فيها جزء مستقل واحد، أما الجملة المركبة compound ففيها جزآن مستقلان تربطهما كلمة من FANBOYS."}, {"num": 79, "meeting": 4, "question": "True or False: In a compound sentence, we put a comma before the FANBOYS word.", "options": ["True", "False"], "correct": 0, "explanation": "صحيح، تركيب الجملة المركبة: جملة كاملة + فاصلة + كلمة FANBOYS + جملة كاملة."}, {"num": 80, "meeting": 4, "question": "True or False: 'Quiet' is the opposite of 'usual'.", "options": ["True", "False"], "correct": 1, "explanation": "خطأ، عكس quiet هو noisy أي صاخب، أما usual فمرادفها normal وعكسها abnormal."}, {"num": 81, "meeting": 5, "question": "She __________ English for two hours every evening, but her siblings __________ in the morning.", "options": ["study, studies", "studies, study", "is studying, are studying", "studys, study"], "correct": 1, "explanation": "مع she نضيف s للفعل فنقول studies، ومع siblings الجمع نستخدم study بدون s."}, {"num": 82, "meeting": 5, "question": "She __________ like coffee. She prefers tea.", "options": ["doesn't", "don't", "isn't", "aren't"], "correct": 0, "explanation": "مع she في النفي بالمضارع البسيط نستخدم doesn't ثم الفعل في المصدر like."}, {"num": 83, "meeting": 5, "question": "My __________ house is in the north of the country. Their house is spacious.", "options": ["parent's", "parents", "parents'", "parents's"], "correct": 2, "explanation": "كلمة parents جمع منتظم ينتهي بـ s، وللملكية نضيف فاصلة عليا فقط: parents'."}, {"num": 84, "meeting": 5, "question": "The __________ bags are in the hall.", "options": ["childrens", "children's", "childrens'", "children"], "correct": 1, "explanation": "كلمة children جمع غير منتظم لا ينتهي بـ s، وللملكية نضيف 's فنكتب children's."}, {"num": 85, "meeting": 5, "question": "He is __________ engineer, and his sister is __________ nurse.", "options": ["a / an", "an / an", "a / a", "an / a"], "correct": 3, "explanation": "نستخدم an قبل صوت متحرك في engineer، ونستخدم a قبل nurse."}, {"num": 86, "meeting": 5, "question": "\"How __________ do you play tennis?\" \"Twice a week.\"", "options": ["many", "much", "often", "long"], "correct": 2, "explanation": "نسأل عن عدد المرات أو التكرار بـ How often، والإجابة Twice a week تؤكد ذلك."}, {"num": 87, "meeting": 5, "question": "There __________ a lot of information on the university website.", "options": ["is", "are", "have", "be"], "correct": 0, "explanation": "كلمة information اسم لا يُعد، لذلك نستخدم There is وليس There are."}, {"num": 88, "meeting": 5, "question": "We usually meet __________ the afternoon, after classes.", "options": ["on", "at", "for", "in"], "correct": 3, "explanation": "نستخدم in مع أجزاء اليوم مثل in the afternoon و in the morning."}, {"num": 89, "meeting": 5, "question": "\"__________ bag is this?\" \"It's Sara's.\"", "options": ["Who", "Whose", "Which", "What"], "correct": 1, "explanation": "نسأل عن الملكية بـ Whose، والإجابة It's Sara's توضح صاحب الحقيبة."}, {"num": 90, "meeting": 5, "question": "A person who does an interview is called an __________.", "options": ["interviewer", "interviewee", "interview", "applicant"], "correct": 0, "explanation": "الشخص الذي يجري المقابلة هو interviewer، أما المتقدم للوظيفة فهو applicant أو interviewee."}, {"num": 91, "meeting": 5, "question": "My __________ is visiting us this weekend. Out of my sister's five children, Tamer is my favorite.", "options": ["cousin", "niece", "nephew", "brother-in-law"], "correct": 2, "explanation": "ابن الأخ أو الأخت يسمى nephew، أما بنت الأخ أو الأخت فتسمى niece."}, {"num": 92, "meeting": 5, "question": "The movie was very __________, so people fell asleep while watching it.", "options": ["bored", "boring", "bore", "bores"], "correct": 1, "explanation": "نستخدم الصفة المنتهية بـ ing لوصف الشيء المسبب للشعور، فالفيلم boring أي ممل."}, {"num": 93, "meeting": 5, "question": "Which sentence is correct?", "options": ["She works as a large company.", "She works for Cairo.", "She works in a teacher.", "She works for a large company."], "correct": 3, "explanation": "نستخدم work for مع الشركة، وwork as مع الوظيفة، وwork in مع المدينة أو البلد."}, {"num": 94, "meeting": 5, "question": "The schedule is __________. It cannot be changed under any circumstances.", "options": ["flexible", "fluent", "fixed", "dangerous"], "correct": 2, "explanation": "كلمة fixed تعني ثابت لا يتغير، وهي عكس flexible أي مرن."}, {"num": 95, "meeting": 5, "question": "Which sentence is correct?", "options": ["I don't agree with you.", "I not agree with you.", "I am not agree with you.", "I amn't agree with you."], "correct": 0, "explanation": "لا يأتي فعل في المصدر بعد فعل to be، لذلك ننفي agree بـ don't فنقول I don't agree."}, {"num": 96, "meeting": 5, "question": "True or False: After don't and doesn't, we use the verb in its base form (infinitive).", "options": ["True", "False"], "correct": 0, "explanation": "صحيح، تركيب النفي هو don't/doesn't + فعل في المصدر، مثل They don't play."}, {"num": 97, "meeting": 5, "question": "True or False: The sentence 'They don't has a car.' is correct.", "options": ["True", "False"], "correct": 1, "explanation": "خطأ، بعد don't نستخدم have في المصدر، فالصحيح They don't have a car."}, {"num": 98, "meeting": 5, "question": "True or False: We use a/an for something general and 'the' for something specific.", "options": ["True", "False"], "correct": 0, "explanation": "صحيح، a boy تعني أي ولد بشكل عام، أما the boy فتعني ولداً محدداً معروفاً."}, {"num": 99, "meeting": 5, "question": "True or False: 'Information' is a countable noun, so we can say 'an information'.", "options": ["True", "False"], "correct": 1, "explanation": "خطأ، كلمة information لا تُعد، فلا نقول an information ولا informations."}, {"num": 100, "meeting": 5, "question": "True or False: In 'She works part-time at the café', 'part-time' describes how she works, while a 'part-timer' is the person.", "options": ["True", "False"], "correct": 0, "explanation": "صحيح، نقول works part-time لوصف طريقة العمل، ونقول is a part-timer لوصف الشخص نفسه."}, {"num": 101, "meeting": 6, "question": "What is the topic sentence?", "options": ["The last sentence of the paragraph", "A sentence that starts with 'In conclusion'", "A sentence that gives examples and details", "The first sentence, which introduces the topic"], "correct": 3, "explanation": "الجملة الموضوعية topic sentence هي أول جملة في الفقرة وتقدم الموضوع."}, {"num": 102, "meeting": 6, "question": "What is the 'controlling idea' in a topic sentence?", "options": ["The transition word at the start", "What exactly you are going to talk about", "The name of the writer", "The final opinion of the paragraph"], "correct": 1, "explanation": "الفكرة المسيطرة controlling idea تحدد بالضبط الجانب الذي ستتحدث عنه في الفقرة."}, {"num": 103, "meeting": 6, "question": "Which is a correct topic sentence?", "options": ["My mom is the closest person to my heart because of her supportive nature and resilience.", "First, my mom is the closest person to my heart.", "She is the closest person to my heart because of her supportive nature.", "In conclusion, my mom is the closest person to my heart."], "correct": 0, "explanation": "في الجملة الموضوعية نكتب اسم الموضوع كاسم لا ضمير، فلا نبدأ بـ She، ولا نستخدم كلمات انتقالية فيها."}, {"num": 104, "meeting": 6, "question": "What do the supporting sentences do?", "options": ["Introduce the topic for the first time", "Conclude the paragraph in one sentence", "Give details and examples in the body of the paragraph", "Repeat the topic sentence word for word"], "correct": 2, "explanation": "الجمل الداعمة supporting sentences هي جسم الفقرة وتعطي التفاصيل والأمثلة."}, {"num": 105, "meeting": 6, "question": "Which transition words are used to order supporting sentences?", "options": ["Finally, In the end, Overall", "First, Second, Third", "Because, when, although", "For, and, nor, but"], "correct": 1, "explanation": "نرتب الجمل الداعمة بكلمات مثل First وSecond وThird، وكل كلمة انتقالية يتبعها فاصلة ثم جملة."}, {"num": 106, "meeting": 6, "question": "What should the concluding sentence do?", "options": ["Introduce a completely new idea", "Give the first example", "List all the supporting details again", "Rephrase the topic sentence or main ideas without new ideas"], "correct": 3, "explanation": "الجملة الختامية تعيد صياغة الجملة الموضوعية أو الأفكار الرئيسية ولا تقدم أفكاراً جديدة."}, {"num": 107, "meeting": 6, "question": "Which transition word can start a concluding sentence?", "options": ["First,", "Second,", "In conclusion,", "Moreover,"], "correct": 2, "explanation": "من كلمات بدء الجملة الختامية: In conclusion وFinally وIn the end وTo sum up."}, {"num": 108, "meeting": 6, "question": "For EL097 (Level 1), what is required in the descriptive paragraph?", "options": ["About 100 words and not less than 10 sentences", "About 50 words and 5 sentences", "About 120 words and 5 sentences", "About 200 words and 20 sentences"], "correct": 0, "explanation": "فقرة EL097 حوالي 100 كلمة ولا تقل عن 10 جمل: جملة موضوعية وجمل داعمة وجملة ختامية."}, {"num": 109, "meeting": 6, "question": "In a descriptive paragraph, what does 'Show, not tell' mean?", "options": ["Copy sentences from the internet", "Use pronouns instead of nouns", "Write only facts and numbers", "Describe using words, images and imagination"], "correct": 3, "explanation": "في الوصف نرسم صورة بالكلمات والخيال بدلاً من الإخبار المباشر فقط."}, {"num": 110, "meeting": 6, "question": "What must you do in brainstorming before writing?", "options": ["Write the concluding sentence first", "Generate ideas and organize them", "Check only the spelling", "Memorize a ready paragraph"], "correct": 1, "explanation": "العصف الذهني brainstorming يعني توليد الأفكار وتنظيمها قبل البدء في الكتابة."}, {"num": 111, "meeting": 6, "question": "When describing a place, which points should you write about?", "options": ["Location, population, capital city, weather and famous places", "Hair colour, eye colour and marital status", "Salary, dress code and working hours", "Features, battery and camera"], "correct": 0, "explanation": "عند وصف مكان نذكر الموقع والسكان والعاصمة والطقس والأماكن المشهورة وأسباب حبنا له."}, {"num": 112, "meeting": 6, "question": "When describing a person, which points should you write about?", "options": ["Capital city, currency and population", "Location, size and famous food", "Appearance, personality, job and nationality", "Salary, position and dress code"], "correct": 2, "explanation": "عند وصف شخص نذكر المظهر والشخصية والوظيفة والجنسية واللغة والحالة الاجتماعية."}, {"num": 113, "meeting": 6, "question": "Which sentence is correct?", "options": ["I love Paris because of it is beautiful.", "I love Paris because of its beauty.", "I love Paris because its beauty.", "I love Paris because of beautiful."], "correct": 1, "explanation": "نستخدم because of يتبعها اسم مثل its beauty، أما because فيتبعها جملة كاملة."}, {"num": 114, "meeting": 6, "question": "Which word describes hair that is not straight and not curly?", "options": ["Hazel", "Humble", "Ambitious", "Wavy"], "correct": 3, "explanation": "كلمة wavy تعني مموج وتصف الشعر، أما hazel فتصف لون العيون العسلي."}, {"num": 115, "meeting": 6, "question": "According to the writing guidelines, how should you use AI search templates?", "options": ["Ask AI to write the whole paragraph for you", "Copy AI sentences exactly", "Ask for points and information, not sentences, and write yourself", "Avoid searching for any information"], "correct": 2, "explanation": "الإرشادات تقول ابحث عن أفكار ومعلومات في نقاط، ولا تستخدم الذكاء الاصطناعي لكتابة الجمل بدلاً منك."}, {"num": 116, "meeting": 6, "question": "True or False: The topic sentence should not contain a transition word.", "options": ["True", "False"], "correct": 0, "explanation": "صحيح، الجملة الموضوعية جملة واحدة تقدم الموضوع بدون كلمة انتقالية."}, {"num": 117, "meeting": 6, "question": "True or False: You should leave a blank line between the topic sentence, the supporting sentences and the concluding sentence.", "options": ["True", "False"], "correct": 1, "explanation": "خطأ، لا تترك سطراً فارغاً داخل الفقرة، فالفقرة كلها كتلة واحدة متصلة."}, {"num": 118, "meeting": 6, "question": "True or False: The concluding sentence is a good place to introduce a new idea.", "options": ["True", "False"], "correct": 1, "explanation": "خطأ، لا تقدم أفكاراً جديدة في الجملة الختامية، بل أعد صياغة الفكرة الرئيسية."}, {"num": 119, "meeting": 6, "question": "True or False: A descriptive paragraph should use only simple sentences.", "options": ["True", "False"], "correct": 1, "explanation": "خطأ، يجب أن تمزج بين الجمل البسيطة والمركبة والمعقدة simple وcompound وcomplex."}, {"num": 120, "meeting": 6, "question": "True or False: Supporting sentences must include transition words such as 'Moreover' and 'In addition' to add ideas.", "options": ["True", "False"], "correct": 0, "explanation": "صحيح، الجمل الداعمة تستخدم كلمات انتقالية، وMoreover وIn addition تفيدان إضافة أفكار."}];
+const Q=ITEMS.map(x=>({ch:x.meeting,t:x.question,options:x.options,correct:x.correct,w:x.explanation}));
+const opts=(q,i)=>{const o=q.options.map((t,k)=>[t,k===q.correct]);if(o.length<4)return o;for(let k=o.length-1;k>0;k--){const j=(i*7+k*3+1)%(k+1);[o[k],o[j]]=[o[j],o[k]]}return o};
+const $=id=>document.getElementById(id);
+let mode="train",tab=0,wrongSet=null,pos=0,examAns={},examDone=false,timerId=null,secondsLeft=0;
+let ans={};try{ans=JSON.parse(localStorage.getItem("el097"))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem("el097",JSON.stringify(ans))}catch(e){}};
+const curAns=()=>mode==="exam"?examAns:ans;
+const isWrong=i=>ans[i]!==undefined&&!opts(Q[i],i)[ans[i]]?.[1];
+function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+function ids(){return Q.map((q,i)=>i).filter(i=>wrongSet?wrongSet.has(i):(!tab||Q[i].ch===tab))}
+function score(){
+  const list=ids(),a=curAns(),done=list.filter(i=>a[i]!==undefined);
+  if(mode==="train"){
+    const ok=done.filter(i=>opts(Q[i],i)[a[i]]?.[1]);
+    $("score").textContent=`نتيجتك: ${ok.length} صحيحة من ${done.length} مجابة، والمجموع ${list.length} سؤال`;
+  }else{
+    $("score").textContent=examDone?"انتهى الامتحان — دي نتيجتك تحت":`جاوبت ${done.length} من ${list.length} سؤال — الإجابات الصح هتظهر بعد ما تخلص`;
+  }
+  $("progress-fill").style.width=(list.length?done.length/list.length*100:0)+"%";
+  $("wrong-count").textContent=Q.map((q,i)=>i).filter(isWrong).length;
+}
+function card(i){
+  const q=Q[i],d=el("div","","q"),a=curAns();
+  const meta=el("div","","meta");
+  meta.append(el("span","سؤال "+(i+1),"num"),el("span","المجموعة "+q.ch,"ch"));
+  d.append(meta);d.append(el("h2",q.t));
+  const o=opts(q,i),L=["أ","ب","ج","د"],reveal=(mode==="train"&&a[i]!==undefined)||examDone;
+  o.forEach(([t,ok],k)=>{
+    const b=el("button"),lt=el("span",L[k],"letter"),tx=el("span",t);
+    b.append(lt,tx);
+    if(reveal&&a[i]!==undefined){
+      b.disabled=true;
+      if(ok){b.className="ok";lt.innerHTML='<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>'}
+      else if(a[i]===k){b.className="no";lt.innerHTML='<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'}
+    }else if(a[i]===k){b.className="picked"}
+    b.onclick=()=>{
+      if(mode==="train"&&ans[i]!==undefined)return;
+      if(mode==="exam"&&examDone)return;
+      a[i]=k;if(mode==="train")save();
+      draw();
+    };
+    d.append(b);
+  });
+  if(reveal&&a[i]!==undefined&&q.w){const w=el("div","","why");w.innerHTML='<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>';w.append(document.createTextNode(q.w));d.append(w)}
+  return d;
+}
+function resultCard(){
+  const list=ids(),done=list.filter(i=>examAns[i]!==undefined);
+  const ok=done.filter(i=>opts(Q[i],i)[examAns[i]]?.[1]).length;
+  const wrong=done.length-ok,blank=list.length-done.length;
+  const pct=list.length?Math.round(ok/list.length*100):0;
+  const d=el("div","","");d.id="result";
+  const face='<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><polyline points="15.5 13 17 22 12 19 7 22 8.5 13"/></svg>';
+  const fc=el("div","","big");fc.innerHTML=face;d.append(fc,el("div",pct+"%","big"));
+  d.append(el("p",pct>=85?"ممتاز! جاهز للفاينل":pct>=70?"جيد جدًا، قربت":pct>=50?"كويس، راجع الغلطات وهتتحسن":"متقلقش، راجع وركز على الغلطات"));
+  const st=el("div","","stats");
+  st.append(el("span","صح: "+ok,"stat"),el("span","غلط: "+wrong,"stat"),el("span","بدون إجابة: "+blank,"stat"));
+  d.append(st);
+  d.append(el("p","تقدر تتنقل بين الأسئلة تحت عشان تراجع إجاباتك والشرح."));
+  return d;
+}
+function draw(){
+  const list=ids();
+  if(pos>=list.length)pos=Math.max(0,list.length-1);
+  const stage=$("stage");stage.replaceChildren();
+  if(mode==="exam"&&examDone)stage.append(resultCard());
+  if(list.length)stage.append(card(list[pos]));
+  else stage.append(el("p","مفيش أسئلة هنا"));
+  $("counter").textContent=list.length?`السؤال ${pos+1} من ${list.length}`:"";
+  $("prev").disabled=pos<=0;
+  $("next").disabled=pos>=list.length-1;
+  const a=curAns(),dots=$("dots");dots.replaceChildren();
+  list.forEach((qi,idx)=>{
+    const b=el("button",String(qi+1));
+    if(idx===pos)b.className="cur";
+    else if(a[qi]!==undefined){
+      if(mode==="train"||examDone)b.className=opts(Q[qi],qi)[a[qi]]?.[1]?"ok":"no";
+      else b.className="picked";
+    }
+    b.onclick=()=>{pos=idx;draw();window.scrollTo({top:0,behavior:"smooth"})};
+    dots.append(b);
+  });
+  [...$("tabs").children].forEach(b=>b.setAttribute("aria-pressed",+b.dataset.ch===tab&&!wrongSet));
+  $("show-all").hidden=!wrongSet;
+  $("finish").hidden=!(mode==="exam"&&!examDone);
+  $("reset").hidden=mode==="exam";
+  $("redo-wrong").hidden=mode==="exam";
+  $("timer").hidden=!(mode==="exam"&&!examDone);
+  score();
+}
+function fmt(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+function startTimer(){
+  stopTimer();
+  secondsLeft=Math.max(60,Math.round(ids().length*36));
+  const t=$("timer");t.textContent="الوقت المتبقي: "+fmt(secondsLeft);t.classList.remove("low");
+  timerId=setInterval(()=>{
+    secondsLeft--;
+    t.textContent="الوقت المتبقي: "+fmt(Math.max(0,secondsLeft));
+    if(secondsLeft<=60)t.classList.add("low");
+    if(secondsLeft<=0){stopTimer();finishExam(true)}
+  },1000);
+}
+function stopTimer(){if(timerId){clearInterval(timerId);timerId=null}}
+function setMode(m){
+  mode=m;wrongSet=null;pos=0;examDone=false;
+  $("mode-train").setAttribute("aria-pressed",m==="train");
+  $("mode-exam").setAttribute("aria-pressed",m==="exam");
+  if(m==="exam"){examAns={};startTimer()}else stopTimer();
+  draw();
+}
+function finishExam(auto){
+  if(examDone)return;
+  const list=ids(),done=list.filter(i=>examAns[i]!==undefined);
+  if(!auto&&done.length<list.length&&!confirm(`لسه فيه ${list.length-done.length} سؤال من غير إجابة. متأكد إنك عاوز تنهي الامتحان؟`))return;
+  examDone=true;stopTimer();pos=0;draw();window.scrollTo({top:0,behavior:"smooth"});
+}
+[[0,"الكل"],[1,"المجموعة 1"],[2,"المجموعة 2"],[3,"المجموعة 3"],[4,"المجموعة 4"],[5,"المجموعة 5"],[6,"المجموعة 6"]].forEach(([c,n])=>{
+  const b=el("button",n);b.dataset.ch=c;
+  b.onclick=()=>{tab=c;wrongSet=null;pos=0;if(mode==="exam"&&!examDone){examAns={};startTimer()}draw()};
+  $("tabs").append(b);
+});
+$("mode-train").onclick=()=>setMode("train");
+$("mode-exam").onclick=()=>setMode("exam");
+$("finish").onclick=()=>finishExam(false);
+$("prev").onclick=()=>{if(pos>0){pos--;draw()}};
+$("next").onclick=()=>{if(pos<ids().length-1){pos++;draw()}};
+document.addEventListener("keydown",e=>{
+  if(e.key==="ArrowLeft")$("next").click();
+  if(e.key==="ArrowRight")$("prev").click();
+});
+$("reset").onclick=()=>{
+  if(!confirm("متأكد؟ هتتمسح كل إجاباتك وتبدأ من الصفر."))return;
+  ans={};wrongSet=null;tab=0;pos=0;save();draw();window.scrollTo({top:0,behavior:"smooth"});
+};
+$("redo-wrong").onclick=()=>{
+  const wrong=Q.map((q,i)=>i).filter(isWrong);
+  if(!wrong.length){alert("مفيش أسئلة غلط لحد دلوقتي");return}
+  wrong.forEach(i=>delete ans[i]);wrongSet=new Set(wrong);pos=0;save();draw();window.scrollTo({top:0,behavior:"smooth"});
+};
+$("show-all").onclick=()=>{wrongSet=null;pos=0;draw()};
+$("toggle-panel").onclick=()=>{
+  const p=$("panel"),open=p.hidden;
+  p.hidden=!open;
+  $("toggle-panel").setAttribute("aria-expanded",open);
+};
+function jumpTo(){
+  const v=parseInt($("jump-input").value,10),list=ids();
+  const idx=list.indexOf(v-1);
+  if(idx===-1){alert("رقم السؤال ده مش موجود في العرض الحالي");return}
+  pos=idx;draw();window.scrollTo({top:0,behavior:"smooth"});
+}
+$("jump-go").onclick=jumpTo;
+$("jump-input").addEventListener("keydown",e=>{if(e.key==="Enter")jumpTo()});
+$("enter-quiz").onclick=()=>{
+  $("landing").hidden=true;$("quiz-screen").hidden=false;
+  window.scrollTo({top:0,behavior:"smooth"});
+};
+$("back").onclick=()=>{
+  $("quiz-screen").hidden=true;$("landing").hidden=false;
+  window.scrollTo({top:0,behavior:"smooth"});
+};
+$("settings-btn").onclick=()=>{
+  const p=$("settings"),open=p.hidden;
+  p.hidden=!open;
+  $("settings-btn").setAttribute("aria-expanded",open);
+};
+draw();
+</script>
+</body>
+</html>
