@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>120 سؤال مراجعة GT101 | مراجعات الفاينل</title>
+<meta name="description" content="اختبار تدريبي من 120 سؤال على Meetings 1-6 من مادة GT101، مع وضع امتحان وملف ملخص للتحميل.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f8;--card:#fff;--tx:#17202e;--mut:#46536b;--line:#dbe2ef;--ac:#0e7c86;--ac-d:#0a5c64;--red:#e5484d;--amber:#f59e0b;--ok:#147a43;--okb:#e2f5ea;--no:#b3261e;--nob:#fce8e6;--grad:linear-gradient(135deg,#0e7c86 0%,#1450b4 100%);--shadow:0 2px 10px rgba(20,50,100,.08)}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1118;--card:#171c27;--tx:#e8ebf2;--mut:#9aa6bb;--line:#283144;--ac:#2dd4bf;--ac-d:#2dd4bf;--ok:#6fd39a;--okb:#143524;--no:#ff9c94;--nob:#43201e;--shadow:0 2px 10px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}
+body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--tx);font:17px/1.8 "Cairo",system-ui,"Segoe UI",Tahoma,sans-serif}
+header{background:var(--grad);color:#fff;padding:36px 16px 30px;text-align:center;border-radius:0 0 28px 28px;box-shadow:var(--shadow)}
+header h1{margin:0;font-size:1.9rem;font-weight:800;line-height:1.4}
+header p{margin:6px 0 0;opacity:.92}
+header .logo{background:#fff;border-radius:18px;padding:10px 20px;display:inline-block;margin-bottom:16px;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+header .logo img{height:62px;display:block}
+main{max-width:800px;margin:auto;padding:20px 14px 44px}
+.toolbar{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow);position:sticky;top:10px;z-index:5}
+#score{font-weight:800;font-size:1.05rem;text-align:center}
+#progress{height:12px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0 14px}
+#progress>div{height:100%;width:0;background:var(--grad);border-radius:99px;transition:width .35s}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px}
+button{font:inherit;font-weight:700;color:var(--tx);background:var(--bg);border:2px solid var(--line);border-radius:99px;padding:7px 18px;cursor:pointer;transition:all .15s}
+button:hover{border-color:var(--ac);transform:translateY(-1px)}
+button:active{transform:translateY(0)}
+button:disabled{cursor:default;transform:none}
+nav button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#fff;box-shadow:0 3px 10px rgba(14,124,134,.35)}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.actions>*{text-align:center;border-radius:14px;padding:11px 10px;font-weight:800;font-size:.98rem}
+.actions .dl{grid-column:1/-1;background:var(--grad);color:#fff;text-decoration:none;box-shadow:0 3px 12px rgba(20,80,180,.35)}
+.actions .primary{background:var(--red);border-color:var(--red);color:#fff}
+.actions .warn{background:var(--amber);border-color:var(--amber);color:#fff}
+.actions #show-all{grid-column:1/-1}
+@media (max-width:520px){.actions{grid-template-columns:1fr}.actions .dl,.actions #show-all{grid-column:auto}header h1{font-size:1.55rem}}
+.q{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:16px;box-shadow:var(--shadow)}
+.q .meta{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.q .num{background:var(--grad);color:#fff;font-weight:800;border-radius:10px;padding:1px 12px;font-size:.92rem}
+.q .ch{font-size:.82rem;color:var(--ac-d);background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:1px 12px;font-weight:700}
+.q h2{font-size:1.08rem;margin:0 0 12px;line-height:1.7}
+.q button{display:flex;align-items:center;gap:10px;width:100%;text-align:right;margin-top:9px;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:600}
+.q button:hover:not(:disabled){border-color:var(--ac);background:var(--card)}
+.q button .letter{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem}
+.q button.ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}
+.q button.ok .letter{background:var(--ok);border-color:var(--ok);color:#fff}
+.q button.no{background:var(--nob);border-color:var(--no);color:var(--no)}
+.q button.no .letter{background:var(--no);border-color:var(--no);color:#fff}
+.why{margin-top:12px;font-size:.95rem;color:var(--mut);background:var(--bg);border-right:4px solid var(--ac);border-radius:10px;padding:9px 14px}
+.subject{display:block;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin-top:16px;text-decoration:none;color:var(--tx);box-shadow:var(--shadow);transition:all .15s}
+a.subject:hover{border-color:var(--ac);transform:translateY(-2px)}
+.subject h2{margin:0 0 6px;font-size:1.3rem}
+.subject p{margin:0;color:var(--mut)}
+.subject .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.subject .chip{font-size:.85rem;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:2px 14px}
+.subject.soon{opacity:.55}
+footer{text-align:center;padding:20px 16px 26px;font-size:.92rem;color:var(--mut);border-top:1px solid var(--line);margin-top:34px}
+footer .social{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:9px}
+footer .social a{display:inline-flex;align-items:center;gap:8px;color:var(--tx);text-decoration:none;font-weight:800;background:var(--card);border:2px solid var(--line);border-radius:99px;padding:8px 20px;transition:all .15s}
+footer .social a:hover{border-color:var(--ac);transform:translateY(-1px)}
+footer svg{width:18px;height:18px;fill:currentColor}
+.ic{vertical-align:-4px;flex:0 0 auto}
+button .ic,a .ic{margin-inline-end:7px}
+h1 .ic{vertical-align:-3px;margin-inline-end:8px}
+
+.modebar{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+.modebar button{flex:1;max-width:220px;padding:10px}
+.modebar button[aria-pressed=true]{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 3px 12px rgba(20,80,180,.35)}
+#timer{font-weight:800;text-align:center;font-size:1.15rem;margin-bottom:6px}
+#timer.low{color:var(--red)}
+.qnav{display:flex;gap:10px;margin-top:16px}
+.qnav button{flex:1;padding:12px;font-size:1.02rem}
+.qnav .next{background:var(--ac);border-color:var(--ac);color:#fff}
+.qnav button:disabled{opacity:.45}
+#counter{text-align:center;color:var(--mut);font-weight:700;margin-top:10px}
+#dots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+#dots button{width:38px;height:38px;padding:0;border-radius:12px;font-size:.85rem;background:var(--card)}
+#dots button.cur{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac)}
+#dots button.ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}
+#dots button.no{background:var(--nob);border-color:var(--no);color:var(--no)}
+#dots button.picked{background:var(--bg);border-color:var(--ac);color:var(--ac-d)}
+.q button.picked{border-color:var(--ac);background:var(--card)}
+.q button.picked .letter{background:var(--ac);border-color:var(--ac);color:#fff}
+#result{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 18px;margin-top:16px;box-shadow:var(--shadow)}
+#result .big{font-size:2.6rem;font-weight:800;line-height:1.2}
+#result .stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:14px 0}
+#result .stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 18px;font-weight:800}
+.toolbar{position:static}
+.qnav{justify-content:center}
+.qnav button{flex:0 1 190px;padding:11px 18px;border-radius:14px}
+.qnav button:disabled{opacity:.38;filter:grayscale(.6);box-shadow:none}
+.qnav button:disabled:hover{transform:none;border-color:var(--line)}
+#panel{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow)}
+#panel[hidden]{display:none}
+.jump{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.jump input{font:inherit;font-weight:700;width:110px;text-align:center;padding:8px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--tx)}
+.jump input:focus{outline:none;border-color:var(--ac)}
+.legend{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;color:var(--mut);font-size:.88rem;font-weight:700;margin:8px 0 4px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:5px;vertical-align:-2px;margin-inline-end:5px;border:2px solid var(--line)}
+.legend .lg-ok{background:var(--okb);border-color:var(--ok)}
+.legend .lg-no{background:var(--nob);border-color:var(--no)}
+.legend .lg-pick{background:var(--bg);border-color:var(--ac)}
+#toggle-panel{width:100%;margin-top:16px;padding:11px;border-radius:14px}
+#result .big svg{width:54px;height:54px;color:var(--ac)}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+@media (max-width:560px){.choices{grid-template-columns:1fr}}
+.choice{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:30px 18px;text-align:center;text-decoration:none;color:var(--tx);box-shadow:var(--shadow);cursor:pointer;font:inherit;transition:all .15s;width:100%}
+.choice:hover{border-color:var(--ac);transform:translateY(-3px)}
+.choice .ic{width:46px;height:46px;color:var(--ac);margin-bottom:10px}
+.choice h2{margin:0 0 6px;font-size:1.3rem}
+.choice p{margin:0;color:var(--mut);font-size:.95rem}
+.topbar{display:flex;gap:10px;align-items:center;margin-bottom:14px}
+.topbar .spacer{flex:1}
+.topbar button{border-radius:14px;padding:10px 18px}
+#settings-btn{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 3px 12px rgba(20,80,180,.35)}
+#timer{margin:0;font-size:1.05rem}
+#settings{margin-bottom:16px}
+#settings[hidden]{display:none}
+#finish{width:100%;margin-top:14px;padding:12px;border-radius:14px;background:var(--red);border-color:var(--red);color:#fff;font-weight:800}
+#finish[hidden]{display:none}
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><img src="aou-logo.jpg" alt="شعار الجامعة العربية المفتوحة - مصر"></div>
+<h1><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>120 سؤال مراجعة GT101</h1>
+<p>Meetings 1-6 — سؤال بسؤال، تدريب أو امتحان</p>
+</header>
+<main>
+<section id="landing">
+<div class="choices">
+<a class="choice" href="GT101.pdf" download>
+<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+<h2>تحميل المذاكرة</h2>
+<p>ملخص شامل للمادة في ملف PDF، حمّله وذاكر منه على طول</p>
+</a>
+<button class="choice" id="enter-quiz" type="button">
+<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+<h2>تمارين وأسئلة</h2>
+<p>120 سؤال على Meetings 1-6، بوضع تدريب ووضع امتحان</p>
+</button>
+</div>
+</section>
+<section id="quiz-screen" hidden>
+<div class="topbar">
+<button id="back"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>رجوع</button>
+<div class="spacer"></div>
+<div id="timer" hidden></div>
+<button id="settings-btn" aria-expanded="false"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>النتيجة والإعدادات</button>
+</div>
+<div class="toolbar" id="settings" hidden>
+<div class="modebar">
+<button id="mode-train" aria-pressed="true"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>وضع التدريب</button>
+<button id="mode-exam" aria-pressed="false"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>وضع الامتحان</button>
+</div>
+<div id="score" aria-live="polite"></div>
+<div id="progress"><div id="progress-fill"></div></div>
+<nav id="tabs"></nav>
+<div class="actions">
+<a class="dl" href="GT101.pdf" download><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>تحميل ملف المذاكرة PDF</a>
+<button id="reset" class="primary"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>إعادة كل الأسئلة</button>
+<button id="redo-wrong" class="warn"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>إعادة اللي غلطت فيها (<span id="wrong-count">0</span>)</button>
+<button id="show-all" hidden><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>عرض كل الأسئلة</button>
+</div>
+</div>
+<div id="stage"></div>
+<button id="finish" hidden><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>إنهاء الامتحان وعرض النتيجة</button>
+<div class="qnav">
+<button id="prev"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>السابق</button>
+<button id="next" class="next">التالي<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+</div>
+<div id="counter"></div>
+<button id="toggle-panel" aria-expanded="false"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>التنقل بين الأسئلة</button>
+<div id="panel" hidden>
+<div class="jump">
+<label for="jump-input"><b>اذهب إلى سؤال رقم:</b></label>
+<input id="jump-input" type="number" min="1" max="120" inputmode="numeric" placeholder="مثال: 25">
+<button id="jump-go">اذهب</button>
+</div>
+<div class="legend"><span><i class="lg-ok"></i>إجابة صحيحة</span><span><i class="lg-no"></i>إجابة خاطئة</span><span><i class="lg-pick"></i>تم اختيار إجابة</span><span><i></i>غير مجاب</span></div>
+<div id="dots"></div>
+</div>
+<p style="color:var(--mut);margin-top:18px;text-align:center">الأسئلة للتدريب فقط، وليست أسئلة امتحان متوقعة.</p>
+</section>
+</main>
+
+<footer>
+<div class="social">
+<a href="https://github.com/amr5haled" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg> GitHub</a>
+<a href="https://wa.me/amr_el7ag" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87Zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg> @Amr_el7ag</a>
+</div>
+<div>مراجعات الفاينل — بالتوفيق يا أبطال</div>
+<div style="font-size:.88rem;margin-top:6px">موقع شخصي من إعداد الطالب عمرو لمساعدة زملائه، وليس موقعًا رسميًا للجامعة العربية المفتوحة ولا يمثلها.</div>
+</footer>
+
+<script>
+const ITEMS=[{"num": 1, "meeting": 1, "question": "أي مما يلي هو التعريف الصحيح لـData؟", "options": ["معلومات منظمة", "حقائق خام غير معالجة", "برامج", "أجزاء مادية"], "correct": 1, "explanation": "الـdata خام، ولما تتنظم تبقى information."}, {"num": 2, "meeting": 1, "question": "الـInformation هي data اتنظمت أو اتعرضت بشكل له معنى.", "options": ["صح", "غلط"], "correct": 0, "explanation": "ده تعريفها بالظبط."}, {"num": 3, "meeting": 1, "question": "1 Byte يساوي:", "options": ["2 bits", "4 bits", "8 bits", "1024 bits"], "correct": 2, "explanation": "كل 8 bits = byte واحد."}, {"num": 4, "meeting": 1, "question": "أي ترتيب من الأصغر للأكبر صحيح؟", "options": ["KB, GB, MB, TB", "MB, KB, GB, PB", "KB, MB, GB, TB", "GB, TB, PB, MB"], "correct": 2, "explanation": "كل وحدة = 1024 من اللي قبلها."}, {"num": 5, "meeting": 1, "question": "1 PB = 1024 GB.", "options": ["صح", "غلط"], "correct": 1, "explanation": "1 PB = 1024 TB."}, {"num": 6, "meeting": 1, "question": "أي واحدة ليست من وظائف الكمبيوتر الأربعة؟", "options": ["Input", "Process", "Manufacture", "Storage"], "correct": 2, "explanation": "الأربعة: Input وProcess وOutput وStorage."}, {"num": 7, "meeting": 1, "question": "الجزء المسمى عقل الكمبيوتر:", "options": ["RAM", "CPU", "Monitor", "Hard disk"], "correct": 1, "explanation": "هو اللي بيعالج البيانات لمعلومات."}, {"num": 8, "meeting": 1, "question": "القوانين (Laws) إرشادات غير مكتوبة.", "options": ["صح", "غلط"], "correct": 1, "explanation": "القوانين معايير رسمية مكتوبة، والـethics هي غير المكتوبة."}, {"num": 9, "meeting": 1, "question": "تغيير كام كلمة في فقرة من غير ذكر المصدر يعتبر:", "options": ["Paraphrasing مقبول", "Plagiarism", "Piracy", "Citation"], "correct": 1, "explanation": "من أشكال الـplagiarism المذكورة."}, {"num": 10, "meeting": 1, "question": "أداة الجامعات لكشف الانتحال:", "options": ["Turnitin", "Dropbox", "Alexa", "Chrome"], "correct": 0, "explanation": "بتقارن بقواعد بيانات مجلات ومواقع وأبحاث سابقة."}, {"num": 11, "meeting": 1, "question": "أي مما يلي يحمي الملكية الفكرية؟", "options": ["Cookies", "Copyright وpatents وtrademarks", "Firewall فقط", "Turnitin فقط"], "correct": 1, "explanation": "دي أدوات الحماية القانونية المذكورة."}, {"num": 12, "meeting": 1, "question": "الـOperating system نوع من Application software.", "options": ["صح", "غلط"], "correct": 1, "explanation": "ده System software."}, {"num": 13, "meeting": 1, "question": "تعريف Hardware:", "options": ["تعليمات للكمبيوتر", "أي جزء تقدر تلمسه", "ملفات البيانات", "نظام التشغيل"], "correct": 1, "explanation": "الباقي software أو data."}, {"num": 14, "meeting": 1, "question": "اللابتوب اللي بيشتغل بـChrome OS ومستنداته في الـcloud:", "options": ["Ultrabook", "Chromebook", "2-in-1", "Mainframe"], "correct": 1, "explanation": "مصمم يكون متصل بالإنترنت دايمًا."}, {"num": 15, "meeting": 1, "question": "الـUltrabooks فيها CD/DVD drive.", "options": ["صح", "غلط"], "correct": 1, "explanation": "مفيهاش، وده اللي مخليها رفيعة."}, {"num": 16, "meeting": 1, "question": "الكمبيوتر المناسب للتنبؤ بالطقس:", "options": ["Supercomputer", "Embedded", "Tablet", "Mainframe"], "correct": 0, "explanation": "حسابات رياضية مكثفة بسرعة شديدة."}, {"num": 17, "meeting": 1, "question": "الفرق الأساسي للـMainframe:", "options": ["ينفذ برامج قليلة بأقصى سرعة", "يدعم مستخدمين وبرامج كتير في نفس الوقت", "محمول", "جوه الغسالة"], "correct": 1, "explanation": "الاختيار (أ) هو وصف الـsupercomputer."}, {"num": 18, "meeting": 1, "question": "الـEmbedded computer عادةً ما بياخدش input مباشر منك.", "options": ["صح", "غلط"], "correct": 0, "explanation": "ليه برمجته الخاصة وجوه جهاز تاني."}, {"num": 19, "meeting": 1, "question": "اجتماع GPS وكاميرا ومشغل موسيقى في موبايل واحد اسمه:", "options": ["Digital convergence", "Cloud computing", "Multitasking", "Computer forensics"], "correct": 0, "explanation": "وظائف كانت في أجهزة منفصلة."}, {"num": 20, "meeting": 1, "question": "الـAll-in-one computer محتاج tower منفصل.", "options": ["صح", "غلط"], "correct": 1, "explanation": "المعالج والميموري جوه الشاشة.  ## أسئلة Meeting 2 (21–40)"}, {"num": 21, "meeting": 2, "question": "أي واحد input device؟", "options": ["Projector", "Flatbed scanner", "Speakers", "Printer"], "correct": 1, "explanation": "الـscanner بيدخل صور، والباقي output."}, {"num": 22, "meeting": 2, "question": "الصورة المعروضة على الشاشة hard copy.", "options": ["صح", "غلط"], "correct": 1, "explanation": "دي soft copy لأنك ماتقدرش تلمسها."}, {"num": 23, "meeting": 2, "question": "الـsensor اللي بيطفي الشاشة لما تقرب الموبايل من ودنك:", "options": ["Pedometer", "Magnetometer", "Proximity", "Thermometer"], "correct": 2, "explanation": "بيكتشف القرب."}, {"num": 24, "meeting": 2, "question": "الـMagnetometer بيستخدم في:", "options": ["عد الخطوات", "البوصلة", "قياس النبض", "قراءة البصمة"], "correct": 1, "explanation": "بيكشف المجالات المغناطيسية."}, {"num": 25, "meeting": 2, "question": "محتوى الـRAM بيضيع لما الكمبيوتر يتقفل.", "options": ["صح", "غلط"], "correct": 0, "explanation": "لأنها volatile."}, {"num": 26, "meeting": 2, "question": "تعليمات بدء تشغيل الكمبيوتر بتتخزن في:", "options": ["RAM", "ROM", "USB", "Cloud"], "correct": 1, "explanation": "دايمة وكتبها المصنّع."}, {"num": 27, "meeting": 2, "question": "سرعة المعالج بالـGHz لوحدها بتحدد أداء الـCPU.", "options": ["صح", "غلط"], "correct": 1, "explanation": "عدد الـcores كمان مؤثر."}, {"num": 28, "meeting": 2, "question": "أي واحد مفيهوش أجزاء متحركة؟", "options": ["Internal hard disk", "External hard disk", "SSD", "كل ما سبق"], "correct": 2, "explanation": "الـhard disks فيها platters ودراع قراءة."}, {"num": 29, "meeting": 2, "question": "الـExternal hard disk أسرع من الـinternal.", "options": ["صح", "غلط"], "correct": 1, "explanation": "أبطأ في الوصول."}, {"num": 30, "meeting": 2, "question": "ARPANET اتطلقت سنة:", "options": ["1969", "1979", "1991", "2023"], "correct": 0, "explanation": "و1991 سنة ظهور الـWWW."}, {"num": 31, "meeting": 2, "question": "الـWeb والـInternet حاجة واحدة.", "options": ["صح", "غلط"], "correct": 1, "explanation": "الويب جزء (subset) من الإنترنت."}, {"num": 32, "meeting": 2, "question": "الجهاز اللي بيستقبل الطلب ويرجع البيانات:", "options": ["Client", "Server", "Browser", "Spider"], "correct": 1, "explanation": "والـclient هو اللي بيطلب."}, {"num": 33, "meeting": 2, "question": "المعاملات اللي المستهلكين بيبيعوا فيها لبعض:", "options": ["B2B", "B2C", "C2C", "C2B"], "correct": 2, "explanation": "Consumer-to-consumer."}, {"num": 34, "meeting": 2, "question": "الأفضل تستخدم debit card في الشراء أونلاين لأنها أأمن.", "options": ["صح", "غلط"], "correct": 1, "explanation": "الـcredit card غالبًا حمايتها أقوى."}, {"num": 35, "meeting": 2, "question": "في http://www.nytimes.com/section/technology، الـprotocol هو:", "options": [".com", "http", "www.nytimes.com", "/section/technology"], "correct": 1, "explanation": "قواعد جلب المستند."}, {"num": 36, "meeting": 2, "question": "الـTLD المخصص للجيش الأمريكي:", "options": [".gov", ".org", ".mil", ".net"], "correct": 2, "explanation": ".gov للحكومة المدنية."}, {"num": 37, "meeting": 2, "question": "برنامج الـsearch engine اللي بيجمع البيانات من الويب باستمرار:", "options": ["Indexer", "Spider", "Browser", "Search software"], "correct": 1, "explanation": "والـindexer بينظمها."}, {"num": 38, "meeting": 2, "question": "السؤال \"هل المعلومة محدّثة؟\" يخص:", "options": ["Authority", "Accuracy", "Objectivity", "Currency"], "correct": 3, "explanation": "الحداثة."}, {"num": 39, "meeting": 2, "question": "الـEmail وسيلة asynchronous.", "options": ["صح", "غلط"], "correct": 0, "explanation": "مش لازم الطرفين online في نفس الوقت."}, {"num": 40, "meeting": 2, "question": "لإرسال صورة برسالة على الشبكة الخلوية بنستخدم:", "options": ["SMS", "MMS", "IM", "URL"], "correct": 1, "explanation": "الـSMS للنص بس.  ## أسئلة Meeting 3 (41–60)"}, {"num": 41, "meeting": 3, "question": "Critical thinking قائم على:", "options": ["الآراء", "المعتقدات", "الحقائق والمنطق", "الافتراضات"], "correct": 2, "explanation": "تفكير منطقي ومنظم مبني على حقائق."}, {"num": 42, "meeting": 3, "question": "Critical thinking هو Logical وPrecise وSystematic.", "options": ["صح", "غلط"], "correct": 0, "explanation": "دي صفاته الثلاثة."}, {"num": 43, "meeting": 3, "question": "أول خطوة في R.E.D. model:", "options": ["Recognize Assumptions", "Stop and Think", "Draw Conclusions", "Plan of Action"], "correct": 1, "explanation": "وقف المشتتات وصيغ المشكلة."}, {"num": 44, "meeting": 3, "question": "تفضيل المعلومات اللي بتأكد معتقداتك:", "options": ["Objectivity", "Confirmation bias", "Brainstorming", "Reflecting"], "correct": 1, "explanation": "لازم نتجنبه وقت التقييم."}, {"num": 45, "meeting": 3, "question": "\"فصل الحقائق عن الخيال\" بيتم في خطوة:", "options": ["Recognize Assumptions", "Plan of Action", "Stop and Think", "Draw Conclusions"], "correct": 0, "explanation": "ومعاها مراجعة الافتراضات."}, {"num": 46, "meeting": 3, "question": "أي مهارة من الـLower order؟", "options": ["Creating", "Evaluating", "Remembering", "Analyzing"], "correct": 2, "explanation": "مع Understanding."}, {"num": 47, "meeting": 3, "question": "أعلى مستوى في Bloom's taxonomy:", "options": ["Applying", "Evaluating", "Creating", "Understanding"], "correct": 2, "explanation": "تكوين فكرة جديدة."}, {"num": 48, "meeting": 3, "question": "تقسيم المعلومة لأجزائها هو:", "options": ["Analyzing", "Applying", "Creating", "Remembering"], "correct": 0, "explanation": "لرؤية الخصائص الأساسية."}, {"num": 49, "meeting": 3, "question": "أثناء الـBrainstorming لازم تقيم كل فكرة فورًا.", "options": ["صح", "غلط"], "correct": 1, "explanation": "مفيش تقييم، الهدف أكبر عدد أفكار."}, {"num": 50, "meeting": 3, "question": "الترتيب الصحيح لخطوات problem solving:", "options": ["Brainstorming, Reflecting, Choosing, Evaluating, Implementing", "Reflecting, Brainstorming, Choosing, Implementing, Evaluating", "Choosing, Reflecting, Brainstorming, Implementing, Evaluating", "Reflecting, Choosing, Brainstorming, Evaluating, Implementing"], "correct": 1, "explanation": "تفكر، تولد أفكار، تختار، تنفذ، تقيم."}, {"num": 51, "meeting": 3, "question": "\"هذاكر أكتر\" بنفس الطريقة الفاشلة مثال على problem-solving trap.", "options": ["صح", "غلط"], "correct": 0, "explanation": "ماسألتش عن عاداتك أو افتراضاتك."}, {"num": 52, "meeting": 3, "question": "طالب واجه متطلبات جديدة فقرر يعدل شوية بسيطة عشان ينجح بس:", "options": ["Quit", "يقعد من غير تعديل", "Modify skills", "Change and adapt"], "correct": 2, "explanation": "تعديلات قليلة للعبور، مش تطوير كامل."}, {"num": 53, "meeting": 3, "question": "إحساسك إنك ماعندكش القدرة تأدي كويس يعتبر:", "options": ["Fear of consequences", "Feelings of inadequacy", "Lack of preparation", "Academic integrity"], "correct": 1, "explanation": "وحله التشجيع وكتابة نقاط قوتك."}, {"num": 54, "meeting": 3, "question": "الـAnxiety دايمًا ضارة.", "options": ["صح", "غلط"], "correct": 1, "explanation": "ممكن تساعدك تركز أو تخليك متلخبط."}, {"num": 55, "meeting": 3, "question": "أي اختيار مش من تقنيات القراءة المذكورة؟", "options": ["Survey", "Recite", "Cram", "Review"], "correct": 2, "explanation": "الـcramming بننصح نتجنبه."}, {"num": 56, "meeting": 3, "question": "في الـemergency studying المفروض:", "options": ["تذاكر كل حاجة بسطحية", "تتوتر عشان تركز", "تحدد المهم وتتوقع الأسئلة", "تأجل الامتحان"], "correct": 2, "explanation": "وتقبل إنك مش هتغطي الكل."}, {"num": 57, "meeting": 3, "question": "الأفضل تبدأ بأصعب الأسئلة.", "options": ["صح", "غلط"], "correct": 1, "explanation": "ابدأ بالسهل اللي تعرفه."}, {"num": 58, "meeting": 3, "question": "الكلمات المفتاحية المهمة في السؤال اسمها:", "options": ["Trigger words", "Motivators", "Cookies", "Fields"], "correct": 0, "explanation": "علّم عليها عشان ماتغلطش."}, {"num": 59, "meeting": 3, "question": "أي واحد مخالفة للـacademic integrity؟", "options": ["مراجعة أخطائك بعد الامتحان", "استخدام Bluetooth earphones في الامتحان", "الوصول بدري", "قراءة التعليمات"], "correct": 1, "explanation": "أي مساعدة غير مصرح بها غش."}, {"num": 60, "meeting": 3, "question": "الـPost exam review الأفضل يتعمل فورًا بعد الامتحان.", "options": ["صح", "غلط"], "correct": 0, "explanation": "والمعلومة لسه طازة.  ## أسئلة Meeting 4 (61–80)"}, {"num": 61, "meeting": 4, "question": "البرنامج المجاني بقيود ترخيص قليلة:", "options": ["Proprietary", "Open source", "Commercial", "Embedded"], "correct": 1, "explanation": "الـproprietary بيتباع للربح."}, {"num": 62, "meeting": 4, "question": "أي واحد Open source؟", "options": ["Microsoft 365", "Photoshop", "LibreOffice", "Windows"], "correct": 2, "explanation": "الباقي تجاري."}, {"num": 63, "meeting": 4, "question": "برنامج الـspreadsheet في LibreOffice:", "options": ["Writer", "Calc", "Impress", "Base"], "correct": 1, "explanation": "Writer للنصوص وImpress للعروض."}, {"num": 64, "meeting": 4, "question": "Keynote برنامج العروض في Apple iWork.", "options": ["صح", "غلط"], "correct": 0, "explanation": "وPages للنصوص وNumbers للجداول."}, {"num": 65, "meeting": 4, "question": "=SUM(B10:B16) في الـspreadsheet مثال على:", "options": ["Text", "Label", "Function", "Record"], "correct": 2, "explanation": "دالة جاهزة."}, {"num": 66, "meeting": 4, "question": "مجموعة fields مرتبطة تسمى:", "options": ["Table", "Record", "Database", "Folder"], "correct": 1, "explanation": "ومجموعة records = table."}, {"num": 67, "meeting": 4, "question": "الكمبيوتر يقدر يشتغل من غير operating system.", "options": ["صح", "غلط"], "correct": 1, "explanation": "دوره أساسي."}, {"num": 68, "meeting": 4, "question": "أي واحدة مش من وظائف الـOS؟", "options": ["إدارة الـhardware", "توفير user interface", "كتابة أبحاثك", "جدولة المهام"], "correct": 2, "explanation": "دي وظيفة application software."}, {"num": 69, "meeting": 4, "question": "نظام التشغيل المناسب لجهاز طبي بيعمل مهام متكررة في وقت دقيق:", "options": ["Chrome OS", "RTOS", "macOS", "iOS"], "correct": 1, "explanation": "Real-time OS وتدخل المستخدم قليل."}, {"num": 70, "meeting": 4, "question": "الواجهة اللي محتاجة تحفظ الأوامر والـsyntax:", "options": ["GUI", "Menu-driven", "Command-driven", "Touch"], "correct": 2, "explanation": "ومش user-friendly."}, {"num": 71, "meeting": 4, "question": "الـGUI بيسمح بالتفاعل بالـmouse أو اللمس.", "options": ["صح", "غلط"], "correct": 0, "explanation": "وبيعرض رسومات."}, {"num": 72, "meeting": 4, "question": "في Windows، الـroot directory هو:", "options": ["File Explorer", "C: drive", "Desktop", "Documents"], "correct": 1, "explanation": "أعلى الهيكل الهرمي."}, {"num": 73, "meeting": 4, "question": "امتداد قاعدة بيانات Access:", "options": [".xlsx", ".pptx", ".accdb", ".rtf"], "correct": 2, "explanation": ".xlsx لـExcel."}, {"num": 74, "meeting": 4, "question": ".zip امتداد ملف مضغوط.", "options": ["صح", "غلط"], "correct": 0, "explanation": "امتداد .zip يعني ملف مضغوط (compressed) لتقليل حجمه."}, {"num": 75, "meeting": 4, "question": "لو برنامج وقف عن الاستجابة تستخدم:", "options": ["Disk Cleanup", "Task Manager", "Defragmenter", "Magnifier"], "correct": 1, "explanation": "تشوفه أو تقفله."}, {"num": 76, "meeting": 4, "question": "إعادة ترتيب أجزاء الملفات المتفرقة:", "options": ["Disk Cleanup", "Disk Defragmenter", "Narrator", "File Explorer"], "correct": 1, "explanation": "الـCleanup بيمسح بس."}, {"num": 77, "meeting": 4, "question": "الأداة اللي بتقرأ محتوى الشاشة:", "options": ["Magnifier", "Narrator", "High Contrast", "Speech Recognition"], "correct": 1, "explanation": "الـSpeech Recognition العكس: انت بتتكلم وهو يكتب."}, {"num": 78, "meeting": 4, "question": "كل الـutility programs لازم تيجي مع الـOS.", "options": ["صح", "غلط"], "correct": 1, "explanation": "فيه مدفوعة منفصلة وfreeware."}, {"num": 79, "meeting": 4, "question": "نظام التشغيل المستخدم في iPad:", "options": ["Android", "iOS", "Linux", "Chrome OS"], "correct": 1, "explanation": "حسب جدول المحاضرة."}, {"num": 80, "meeting": 4, "question": "Microsoft Teams وZoom مثال على:", "options": ["Database", "Utility", "Project & collaborative software", "System software"], "correct": 2, "explanation": "للشغل عن بعد مع الفريق.  ## أسئلة Meeting 5 (81–100)"}, {"num": 81, "meeting": 5, "question": "القدرة على معايشة مكان تاني من غير ما تكون فيه:", "options": ["Connectivity", "Telepresence", "Virtualization", "Roaming"], "correct": 1, "explanation": "الـTelepresence بيخليك تحس إنك موجود في مكان تاني وانت مش فيه فعليًا."}, {"num": 82, "meeting": 5, "question": "أي واحد مش من عناصر نظام الاتصال الأربعة؟", "options": ["Communication channel", "Connection devices", "Antivirus programs", "Data transmission specifications"], "correct": 2, "explanation": "العنصر الرابع هو أجهزة الإرسال والاستقبال."}, {"num": 83, "meeting": 5, "question": "الكابل اللي بينقل البيانات بنبضات ضوء:", "options": ["Twisted-pair", "Coaxial", "Fiber-optic", "USB"], "correct": 2, "explanation": "أسرع وأخف من coaxial."}, {"num": 84, "meeting": 5, "question": "الـInfrared بيحتاج line of sight.", "options": ["صح", "غلط"], "correct": 0, "explanation": "زي ريموت التليفزيون."}, {"num": 85, "meeting": 5, "question": "التكنولوجيا اللي بتمد مدى Wi-Fi لربط المدن:", "options": ["Bluetooth", "WiMax", "Infrared", "PAN"], "correct": 1, "explanation": "الـWiMax بيمد مدى الشبكات اللاسلكية لمسافات كبيرة تربط مدن، عكس Bluetooth وInfrared قصيري المدى."}, {"num": 86, "meeting": 5, "question": "الـModem وظيفته:", "options": ["تخزين البيانات", "التحويل بين digital وanalog", "طباعة", "كشف الفيروسات"], "correct": 1, "explanation": "في الاتجاهين."}, {"num": 87, "meeting": 5, "question": "الكمبيوتر بيرسل analog signals والتليفون digital.", "options": ["صح", "غلط"], "correct": 1, "explanation": "العكس."}, {"num": 88, "meeting": 5, "question": "أي جهاز متصل بالشبكة اسمه:", "options": ["Node", "Router", "Modem", "Host فقط"], "correct": 0, "explanation": "كمبيوتر أو طابعة أو تخزين."}, {"num": 89, "meeting": 5, "question": "الـnode اللي بيوجه packets من شبكة لشبكة:", "options": ["Switch", "Client", "Router", "Server"], "correct": 2, "explanation": "الـswitch بينسق بين المرسل والمستقبل."}, {"num": 90, "meeting": 5, "question": "شبكة مداها أقل من 100 ميل وبتربط مباني في مدينة:", "options": ["LAN", "MAN", "WAN", "PAN"], "correct": 1, "explanation": "الـMAN (Metropolitan Area Network) بتربط مباني في مدينة ومداها أقل من 100 ميل."}, {"num": 91, "meeting": 5, "question": "الإنترنت أكبر WAN.", "options": ["صح", "غلط"], "correct": 0, "explanation": "الإنترنت فعلًا أكبر شبكة WAN في العالم لأنه بيربط شبكات عبر دول وقارات."}, {"num": 92, "meeting": 5, "question": "حسب المحاضرة، AI هي دراسة طرق حل المشكلات الصعبة في:", "options": ["Exponential time", "Polynomial time", "Real time", "أي وقت"], "correct": 1, "explanation": "باستخدام معرفة عن مجال المشكلة."}, {"num": 93, "meeting": 5, "question": "1 Exabyte يساوي تقريبًا:", "options": ["ألف GB", "مليون TB", "ألف TB", "مليون GB"], "correct": 1, "explanation": "كل وحدة أكبر من اللي قبلها بحوالي 1000 مرة، فالـExabyte يساوي تقريبًا مليون Terabyte."}, {"num": 94, "meeting": 5, "question": "أي V بيخص صدق وجودة البيانات؟", "options": ["Volume", "Velocity", "Variety", "Veracity"], "correct": 3, "explanation": "الـVeracity بتخص مدى صدق البيانات وجودتها وموثوقيتها."}, {"num": 95, "meeting": 5, "question": "الـBig Data ممكن تتدار بسهولة بالأدوات التقليدية.", "options": ["صح", "غلط"], "correct": 1, "explanation": "ده عكس تعريفها."}, {"num": 96, "meeting": 5, "question": "تتبع المخزون مثال على تطبيق:", "options": ["Monitoring and tracking", "Analysis and insight", "New product development", "Data modeling"], "correct": 0, "explanation": "تتبع المخزون مثال على Monitoring and tracking لأنه بيراقب الحركة والمستويات باستمرار."}, {"num": 97, "meeting": 5, "question": "الترتيب الصحيح للـData Processing Chain:", "options": ["Database ← Warehouse ← Mining ← Visualization", "Mining ← Database ← Warehouse ← Visualization", "Warehouse ← Database ← Visualization ← Mining", "Visualization ← Mining ← Database ← Warehouse"], "correct": 0, "explanation": "البيانات بتتخزن في Database، بعدين تتجمع في Warehouse، بعدين Mining يستخرج الأنماط، وأخيرًا Visualization يعرض النتائج."}, {"num": 98, "meeting": 5, "question": "مقاسات XS وS وM وL نوع بيانات:", "options": ["Nominal", "Ordinal", "Interval", "Unstructured"], "correct": 1, "explanation": "قيم ليها ترتيب."}, {"num": 99, "meeting": 5, "question": "MySQL نظام DBMS مجاني open source.", "options": ["صح", "غلط"], "correct": 0, "explanation": "وOracle مثال تجاري."}, {"num": 100, "meeting": 5, "question": "اكتشاف أنماط جديدة ومفيدة من البيانات:", "options": ["Data warehousing", "Data modeling", "Data mining", "Data entry"], "correct": 2, "explanation": "## أسئلة Meeting 6 (101–120)"}, {"num": 101, "meeting": 6, "question": "أهم 3 مخاوف في تطبيق التكنولوجيا:", "options": ["Speed, cost, size", "Privacy, security, ethics", "Hardware, software, data", "Input, output, storage"], "correct": 1, "explanation": "أهم ثلاث مخاوف في تطبيق التكنولوجيا هي الخصوصية والأمان والأخلاقيات."}, {"num": 102, "meeting": 6, "question": "\"مين يملك البيانات؟\" يخص:", "options": ["Accuracy", "Property", "Access", "Ethics فقط"], "correct": 1, "explanation": "سؤال ملكية البيانات بيخص الـProperty، واحد من قضايا PAPA."}, {"num": 103, "meeting": 6, "question": "Accuracy هي مسؤولية جامعي البيانات إنها تكون صحيحة.", "options": ["صح", "غلط"], "correct": 0, "explanation": "الـAccuracy مسؤولية اللي بيجمعوا البيانات إنها تكون صحيحة ودقيقة."}, {"num": 104, "meeting": 6, "question": "اللي بيجمعوا ويبيعوا البيانات الشخصية:", "options": ["Crackers", "Information brokers", "Web bugs", "Hosts"], "correct": 1, "explanation": "أو information resellers."}, {"num": 105, "meeting": 6, "question": "اعتقادك إن محدش يقدر ينتهك خصوصيتك طالما بتستخدم جهازك:", "options": ["Illusion of anonymity", "Online identity", "Confirmation bias", "DRM"], "correct": 0, "explanation": "ده وهم إخفاء الهوية (Illusion of anonymity)، لأن نشاطك ممكن يتتبع حتى على جهازك."}, {"num": 106, "meeting": 6, "question": "محتوى الصفحات وتعليمات عرضها بيتخزن في:", "options": ["History files", "Browser cache", "ROM", "Cookies فقط"], "correct": 1, "explanation": "الـhistory فيه العناوين بس."}, {"num": 107, "meeting": 6, "question": "الـCookies ضارة في حد ذاتها.", "options": ["صح", "غلط"], "correct": 1, "explanation": "مش ضارة، بس بتخزن معلومات عنك."}, {"num": 108, "meeting": 6, "question": "الـcookie اللي بيتتبعك بين المواقع:", "options": ["First-party", "Third-party", "Session ID", "Cache"], "correct": 1, "explanation": "غالبًا من شركة إعلانات."}, {"num": 109, "meeting": 6, "question": "صورة مخفية في إيميل بتنقل معلومات من غير علمك:", "options": ["Web bug", "Worm", "Zombie", "Botnet"], "correct": 0, "explanation": "الـWeb bug صورة مخفية صغيرة بتنقل معلومات عنك من غير ما تعرف."}, {"num": 110, "meeting": 6, "question": "برنامج بيسجل كل ضغطة على الكيبورد:", "options": ["Antivirus", "Keystroke logger", "Router", "Cookie"], "correct": 1, "explanation": "نوع من computer monitoring software."}, {"num": 111, "meeting": 6, "question": "الـAd-Aware مثال على antispyware.", "options": ["صح", "غلط"], "correct": 0, "explanation": "الـAd-Aware برنامج antispyware بيكشف ويشيل برامج التجسس."}, {"num": 112, "meeting": 6, "question": "البرنامج الخبيث اللي بينسخ نفسه ويبطئ الشبكات:", "options": ["Virus", "Worm", "Trojan horse", "Web bug"], "correct": 1, "explanation": "الـWorm بينسخ نفسه وينتشر ويبطئ الشبكات من غير ما يحتاج ملف مضيف."}, {"num": 113, "meeting": 6, "question": "برنامج شكله بريء ومجاني وجواه كود خبيث:", "options": ["Worm", "Trojan horse", "Spider", "Utility"], "correct": 1, "explanation": "الـTrojan horse شكله برنامج بريء أو مجاني لكن جواه كود خبيث."}, {"num": 114, "meeting": 6, "question": "الـWorm ممكن يشيل virus.", "options": ["صح", "غلط"], "correct": 0, "explanation": "مذكورة نصًا في المحاضرة."}, {"num": 115, "meeting": 6, "question": "كمبيوتر مصاب بيتحكم فيه عن بعد:", "options": ["Server", "Zombie", "Host", "Mainframe"], "correct": 1, "explanation": "ومجموعتهم botnet."}, {"num": 116, "meeting": 6, "question": "من يصنع وينشر البرامج الخبيثة حسب المحاضرة:", "options": ["Cracker", "Broker", "Client", "Indexer"], "correct": 0, "explanation": "والـhacker بيحاول الوصول غير المصرح."}, {"num": 117, "meeting": 6, "question": "Hotspot مزيف شبه الحقيقي لسرقة بياناتك:", "options": ["DoS", "Rogue Wi-Fi hotspot", "Data manipulation", "Cyberbullying"], "correct": 1, "explanation": "الـRogue Wi-Fi hotspot نقطة اتصال مزيفة شبه الحقيقية لسرقة بيانات اللي يتصل بيها."}, {"num": 118, "meeting": 6, "question": "هجوم DoS هدفه تبطيء أو إيقاف الأنظمة.", "options": ["صح", "غلط"], "correct": 0, "explanation": "هجوم DoS بيغرق النظام بطلبات عشان يبطئه أو يوقفه عن الخدمة."}, {"num": 119, "meeting": 6, "question": "النسخ أو التوزيع غير المصرح للبرامج:", "options": ["Plagiarism", "Software piracy", "Phishing", "DRM"], "correct": 1, "explanation": "النسخ أو التوزيع غير المصرح به للبرامج اسمه Software piracy (قرصنة البرامج)."}, {"num": 120, "meeting": 6, "question": "الشركات بتمنع انتهاك حقوق النشر باستخدام:", "options": ["DRM", "DoS", "MMS", "RTOS"], "correct": 0, "explanation": "Digital Rights Management."}];
+const Q=ITEMS.map(x=>({ch:x.meeting,t:x.question,options:x.options,correct:x.correct,w:x.explanation}));
+const opts=(q,i)=>{const o=q.options.map((t,k)=>[t,k===q.correct]);if(o.length<4)return o;for(let k=o.length-1;k>0;k--){const j=(i*7+k*3+1)%(k+1);[o[k],o[j]]=[o[j],o[k]]}return o};
+const $=id=>document.getElementById(id);
+let mode="train",tab=0,wrongSet=null,pos=0,examAns={},examDone=false,timerId=null,secondsLeft=0;
+let ans={};try{ans=JSON.parse(localStorage.getItem("gt101"))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem("gt101",JSON.stringify(ans))}catch(e){}};
+const curAns=()=>mode==="exam"?examAns:ans;
+const isWrong=i=>ans[i]!==undefined&&!opts(Q[i],i)[ans[i]]?.[1];
+function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+function ids(){return Q.map((q,i)=>i).filter(i=>wrongSet?wrongSet.has(i):(!tab||Q[i].ch===tab))}
+function score(){
+  const list=ids(),a=curAns(),done=list.filter(i=>a[i]!==undefined);
+  if(mode==="train"){
+    const ok=done.filter(i=>opts(Q[i],i)[a[i]]?.[1]);
+    $("score").textContent=`نتيجتك: ${ok.length} صحيحة من ${done.length} مجابة، والمجموع ${list.length} سؤال`;
+  }else{
+    $("score").textContent=examDone?"انتهى الامتحان — دي نتيجتك تحت":`جاوبت ${done.length} من ${list.length} سؤال — الإجابات الصح هتظهر بعد ما تخلص`;
+  }
+  $("progress-fill").style.width=(list.length?done.length/list.length*100:0)+"%";
+  $("wrong-count").textContent=Q.map((q,i)=>i).filter(isWrong).length;
+}
+function card(i){
+  const q=Q[i],d=el("div","","q"),a=curAns();
+  const meta=el("div","","meta");
+  meta.append(el("span","سؤال "+(i+1),"num"),el("span","Meeting "+q.ch,"ch"));
+  d.append(meta);d.append(el("h2",q.t));
+  const o=opts(q,i),L=["أ","ب","ج","د"],reveal=(mode==="train"&&a[i]!==undefined)||examDone;
+  o.forEach(([t,ok],k)=>{
+    const b=el("button"),lt=el("span",L[k],"letter"),tx=el("span",t);
+    b.append(lt,tx);
+    if(reveal&&a[i]!==undefined){
+      b.disabled=true;
+      if(ok){b.className="ok";lt.innerHTML='<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>'}
+      else if(a[i]===k){b.className="no";lt.innerHTML='<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'}
+    }else if(a[i]===k){b.className="picked"}
+    b.onclick=()=>{
+      if(mode==="train"&&ans[i]!==undefined)return;
+      if(mode==="exam"&&examDone)return;
+      a[i]=k;if(mode==="train")save();
+      draw();
+    };
+    d.append(b);
+  });
+  if(reveal&&a[i]!==undefined&&q.w){const w=el("div","","why");w.innerHTML='<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>';w.append(document.createTextNode(q.w));d.append(w)}
+  return d;
+}
+function resultCard(){
+  const list=ids(),done=list.filter(i=>examAns[i]!==undefined);
+  const ok=done.filter(i=>opts(Q[i],i)[examAns[i]]?.[1]).length;
+  const wrong=done.length-ok,blank=list.length-done.length;
+  const pct=list.length?Math.round(ok/list.length*100):0;
+  const d=el("div","","");d.id="result";
+  const face='<svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><polyline points="15.5 13 17 22 12 19 7 22 8.5 13"/></svg>';
+  const fc=el("div","","big");fc.innerHTML=face;d.append(fc,el("div",pct+"%","big"));
+  d.append(el("p",pct>=85?"ممتاز! جاهز للفاينل":pct>=70?"جيد جدًا، قربت":pct>=50?"كويس، راجع الغلطات وهتتحسن":"متقلقش، راجع وركز على الغلطات"));
+  const st=el("div","","stats");
+  st.append(el("span","صح: "+ok,"stat"),el("span","غلط: "+wrong,"stat"),el("span","بدون إجابة: "+blank,"stat"));
+  d.append(st);
+  d.append(el("p","تقدر تتنقل بين الأسئلة تحت عشان تراجع إجاباتك والشرح."));
+  return d;
+}
+function draw(){
+  const list=ids();
+  if(pos>=list.length)pos=Math.max(0,list.length-1);
+  const stage=$("stage");stage.replaceChildren();
+  if(mode==="exam"&&examDone)stage.append(resultCard());
+  if(list.length)stage.append(card(list[pos]));
+  else stage.append(el("p","مفيش أسئلة هنا"));
+  $("counter").textContent=list.length?`السؤال ${pos+1} من ${list.length}`:"";
+  $("prev").disabled=pos<=0;
+  $("next").disabled=pos>=list.length-1;
+  const a=curAns(),dots=$("dots");dots.replaceChildren();
+  list.forEach((qi,idx)=>{
+    const b=el("button",String(qi+1));
+    if(idx===pos)b.className="cur";
+    else if(a[qi]!==undefined){
+      if(mode==="train"||examDone)b.className=opts(Q[qi],qi)[a[qi]]?.[1]?"ok":"no";
+      else b.className="picked";
+    }
+    b.onclick=()=>{pos=idx;draw();window.scrollTo({top:0,behavior:"smooth"})};
+    dots.append(b);
+  });
+  [...$("tabs").children].forEach(b=>b.setAttribute("aria-pressed",+b.dataset.ch===tab&&!wrongSet));
+  $("show-all").hidden=!wrongSet;
+  $("finish").hidden=!(mode==="exam"&&!examDone);
+  $("reset").hidden=mode==="exam";
+  $("redo-wrong").hidden=mode==="exam";
+  $("timer").hidden=!(mode==="exam"&&!examDone);
+  score();
+}
+function fmt(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+function startTimer(){
+  stopTimer();
+  secondsLeft=Math.max(60,Math.round(ids().length*36));
+  const t=$("timer");t.textContent="الوقت المتبقي: "+fmt(secondsLeft);t.classList.remove("low");
+  timerId=setInterval(()=>{
+    secondsLeft--;
+    t.textContent="الوقت المتبقي: "+fmt(Math.max(0,secondsLeft));
+    if(secondsLeft<=60)t.classList.add("low");
+    if(secondsLeft<=0){stopTimer();finishExam(true)}
+  },1000);
+}
+function stopTimer(){if(timerId){clearInterval(timerId);timerId=null}}
+function setMode(m){
+  mode=m;wrongSet=null;pos=0;examDone=false;
+  $("mode-train").setAttribute("aria-pressed",m==="train");
+  $("mode-exam").setAttribute("aria-pressed",m==="exam");
+  if(m==="exam"){examAns={};startTimer()}else stopTimer();
+  draw();
+}
+function finishExam(auto){
+  if(examDone)return;
+  const list=ids(),done=list.filter(i=>examAns[i]!==undefined);
+  if(!auto&&done.length<list.length&&!confirm(`لسه فيه ${list.length-done.length} سؤال من غير إجابة. متأكد إنك عاوز تنهي الامتحان؟`))return;
+  examDone=true;stopTimer();pos=0;draw();window.scrollTo({top:0,behavior:"smooth"});
+}
+[[0,"الكل"],[1,"Meeting 1"],[2,"Meeting 2"],[3,"Meeting 3"],[4,"Meeting 4"],[5,"Meeting 5"],[6,"Meeting 6"]].forEach(([c,n])=>{
+  const b=el("button",n);b.dataset.ch=c;
+  b.onclick=()=>{tab=c;wrongSet=null;pos=0;if(mode==="exam"&&!examDone){examAns={};startTimer()}draw()};
+  $("tabs").append(b);
+});
+$("mode-train").onclick=()=>setMode("train");
+$("mode-exam").onclick=()=>setMode("exam");
+$("finish").onclick=()=>finishExam(false);
+$("prev").onclick=()=>{if(pos>0){pos--;draw()}};
+$("next").onclick=()=>{if(pos<ids().length-1){pos++;draw()}};
+document.addEventListener("keydown",e=>{
+  if(e.key==="ArrowLeft")$("next").click();
+  if(e.key==="ArrowRight")$("prev").click();
+});
+$("reset").onclick=()=>{
+  if(!confirm("متأكد؟ هتتمسح كل إجاباتك وتبدأ من الصفر."))return;
+  ans={};wrongSet=null;tab=0;pos=0;save();draw();window.scrollTo({top:0,behavior:"smooth"});
+};
+$("redo-wrong").onclick=()=>{
+  const wrong=Q.map((q,i)=>i).filter(isWrong);
+  if(!wrong.length){alert("مفيش أسئلة غلط لحد دلوقتي");return}
+  wrong.forEach(i=>delete ans[i]);wrongSet=new Set(wrong);pos=0;save();draw();window.scrollTo({top:0,behavior:"smooth"});
+};
+$("show-all").onclick=()=>{wrongSet=null;pos=0;draw()};
+$("toggle-panel").onclick=()=>{
+  const p=$("panel"),open=p.hidden;
+  p.hidden=!open;
+  $("toggle-panel").setAttribute("aria-expanded",open);
+};
+function jumpTo(){
+  const v=parseInt($("jump-input").value,10),list=ids();
+  const idx=list.indexOf(v-1);
+  if(idx===-1){alert("رقم السؤال ده مش موجود في العرض الحالي");return}
+  pos=idx;draw();window.scrollTo({top:0,behavior:"smooth"});
+}
+$("jump-go").onclick=jumpTo;
+$("jump-input").addEventListener("keydown",e=>{if(e.key==="Enter")jumpTo()});
+$("enter-quiz").onclick=()=>{
+  $("landing").hidden=true;$("quiz-screen").hidden=false;
+  window.scrollTo({top:0,behavior:"smooth"});
+};
+$("back").onclick=()=>{
+  $("quiz-screen").hidden=true;$("landing").hidden=false;
+  window.scrollTo({top:0,behavior:"smooth"});
+};
+$("settings-btn").onclick=()=>{
+  const p=$("settings"),open=p.hidden;
+  p.hidden=!open;
+  $("settings-btn").setAttribute("aria-expanded",open);
+};
+draw();
+</script>
+</body>
+</html>
